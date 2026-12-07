@@ -104,7 +104,7 @@ export const Home: React.FC<HomeProps> = ({
     <div className="space-y-20 sm:space-y-28 pb-16">
       
       {/* 1. HERO SECTION */}
-      <section className="relative overflow-hidden pt-8 sm:pt-14 pb-12 sm:pb-20 border-b border-slate-200/70 bg-gradient-to-b from-[#E8F5F2]/40 to-transparent">
+      <section className="relative overflow-hidden pt-8 sm:pt-14 pb-12 sm:pb-20 border-b border-slate-200/70 bg-gradient-to-b from-[#F7EEE3]/40 to-transparent">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             
@@ -112,15 +112,15 @@ export const Home: React.FC<HomeProps> = ({
             <div className="lg:col-span-7 space-y-6">
               
               {/* Trust Badge */}
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E8F5F2] border border-[#159A91]/20 text-[#123047] text-xs font-semibold tracking-wide">
-                <ShieldCheck className="w-4 h-4 text-[#159A91]" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F7EEE3] border border-[#B3542F]/20 text-[#2B1B2E] text-xs font-semibold tracking-wide">
+                <ShieldCheck className="w-4 h-4 text-[#B3542F]" />
                 <span>{t('hero_badge')}</span>
               </div>
 
               {/* Refined Display Headline */}
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-extrabold text-[#123047] tracking-tight leading-[1.15]" style={{ textWrap: 'balance' }}>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-extrabold text-[#2B1B2E] tracking-tight leading-[1.15]" style={{ textWrap: 'balance' }}>
                 <span>{t('hero_title_1')} </span>
-                <span className="text-[#159A91] block sm:inline">{t('hero_title_highlight')} </span>
+                <span className="text-[#B3542F] block sm:inline">{t('hero_title_highlight')} </span>
                 <span>{t('hero_title_2')}</span>
               </h1>
 
@@ -133,15 +133,15 @@ export const Home: React.FC<HomeProps> = ({
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <button
                   onClick={() => onNavigate('booking')}
-                  className="py-3.5 px-6 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-sm font-semibold flex items-center justify-center gap-2.5 shadow-md hover:shadow-lg transition-all active:scale-[0.98] group"
+                  className="py-3.5 px-6 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-sm font-semibold flex items-center justify-center gap-2.5 shadow-md hover:shadow-lg transition-all active:scale-[0.98] group"
                 >
-                  <Calendar className="w-4 h-4 text-[#159A91] group-hover:text-white" />
+                  <Calendar className="w-4 h-4 text-[#B3542F] group-hover:text-white" />
                   <span>{t('action_book_appointment')}</span>
                 </button>
 
                 <button
                   onClick={() => onNavigate('doctors')}
-                  className="py-3.5 px-6 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-[#123047] text-sm font-semibold flex items-center justify-center gap-2 transition-colors"
+                  className="py-3.5 px-6 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-[#2B1B2E] text-sm font-semibold flex items-center justify-center gap-2 transition-colors"
                 >
                   <span>{t('action_explore_doctors')}</span>
                   <ChevronRight className="w-4 h-4 text-slate-400 rtl:rotate-180" />
@@ -151,7 +151,7 @@ export const Home: React.FC<HomeProps> = ({
                   href={getQuickChatWhatsAppUrl(language)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="py-3.5 px-4 rounded-xl bg-[#E8F5F2] hover:bg-[#159A91]/15 text-[#159A91] text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 transition-colors font-mono"
+                  className="py-3.5 px-4 rounded-xl bg-[#F7EEE3] hover:bg-[#B3542F]/15 text-[#B3542F] text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 transition-colors font-mono"
                   title="WhatsApp: +201017238942"
                 >
                   <MessageSquare className="w-4 h-4 text-emerald-600" />
@@ -162,7 +162,7 @@ export const Home: React.FC<HomeProps> = ({
               {/* Adjacency Trust Indicators */}
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-slate-200/80 text-xs">
                 <div>
-                  <div className="font-extrabold text-lg sm:text-xl text-[#123047] tabular-nums">
+                  <div className="font-extrabold text-lg sm:text-xl text-[#2B1B2E] tabular-nums">
                     {t('hero_stat_1_val')}
                   </div>
                   <div className="text-slate-500 text-[11px] font-medium leading-tight mt-0.5">
@@ -170,7 +170,7 @@ export const Home: React.FC<HomeProps> = ({
                   </div>
                 </div>
                 <div>
-                  <div className="font-extrabold text-lg sm:text-xl text-[#123047] tabular-nums">
+                  <div className="font-extrabold text-lg sm:text-xl text-[#2B1B2E] tabular-nums">
                     {t('hero_stat_2_val')}
                   </div>
                   <div className="text-slate-500 text-[11px] font-medium leading-tight mt-0.5">
@@ -178,7 +178,7 @@ export const Home: React.FC<HomeProps> = ({
                   </div>
                 </div>
                 <div>
-                  <div className="font-extrabold text-lg sm:text-xl text-[#123047] tabular-nums">
+                  <div className="font-extrabold text-lg sm:text-xl text-[#2B1B2E] tabular-nums">
                     {t('hero_stat_3_val')}
                   </div>
                   <div className="text-slate-500 text-[11px] font-medium leading-tight mt-0.5">
@@ -186,7 +186,7 @@ export const Home: React.FC<HomeProps> = ({
                   </div>
                 </div>
                 <div>
-                  <div className="font-extrabold text-lg sm:text-xl text-[#159A91]">
+                  <div className="font-extrabold text-lg sm:text-xl text-[#B3542F]">
                     {t('hero_stat_4_val')}
                   </div>
                   <div className="text-slate-500 text-[11px] font-medium leading-tight mt-0.5">
@@ -202,7 +202,7 @@ export const Home: React.FC<HomeProps> = ({
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 bg-white">
                 <img
                   src="/images/hero_clinic_reception_1793322345096.jpg"
-                  alt="Al Nura Medical Clinic Flagship Reception Atrium in Dubai"
+                  alt="A modern treatment suite at Al Nura Medical Clinic"
                   className="w-full h-80 sm:h-96 lg:h-[460px] object-cover"
                   referrerPolicy="no-referrer"
                 />
@@ -213,7 +213,7 @@ export const Home: React.FC<HomeProps> = ({
                     <span>Downtown Dubai Flagship Center</span>
                   </div>
                   <h3 className="text-base sm:text-lg font-bold leading-tight text-white">
-                    {language === 'ar' ? 'بيئة استشفائية راقية تواكب أعلى المقاييس العالمية' : 'A Tranquil Healthcare Sanctuary in Downtown Dubai'}
+                    {language === 'ar' ? 'بيئة استشفائية راقية تواكب أعلى المقاييس العالمية' : 'Consultant-Led Care, Minutes From Downtown Dubai'}
                   </h3>
                   <div className="flex items-center gap-2 mt-2 text-xs text-white/80">
                     <span>Valet P1 Available</span>
@@ -232,10 +232,10 @@ export const Home: React.FC<HomeProps> = ({
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
               {language === 'ar' ? 'الأقسام الطبية المعتمدة' : 'Clinical Disciplines'}
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
               {t('section_specialties_title')}
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-xl">
@@ -244,7 +244,7 @@ export const Home: React.FC<HomeProps> = ({
           </div>
           <button
             onClick={() => onNavigate('specialties')}
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#159A91] hover:text-[#123047] transition-colors whitespace-nowrap shrink-0 group"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#B3542F] hover:text-[#2B1B2E] transition-colors whitespace-nowrap shrink-0 group"
           >
             <span>{t('action_explore_specialties')}</span>
             <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
@@ -256,13 +256,13 @@ export const Home: React.FC<HomeProps> = ({
             <div
               key={spec.id}
               onClick={() => onSelectSpecialty(spec)}
-              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#159A91]/40 transition-all cursor-pointer group flex flex-col justify-between"
+              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#B3542F]/40 transition-all cursor-pointer group flex flex-col justify-between"
             >
               <div>
-                <div className="w-12 h-12 rounded-xl bg-[#E8F5F2] text-[#159A91] flex items-center justify-center mb-4 group-hover:bg-[#159A91] group-hover:text-white transition-colors">
+                <div className="w-12 h-12 rounded-xl bg-[#F7EEE3] text-[#B3542F] flex items-center justify-center mb-4 group-hover:bg-[#B3542F] group-hover:text-white transition-colors">
                   {renderSpecialtyIcon(spec.iconName)}
                 </div>
-                <h3 className="text-base font-bold text-[#123047] group-hover:text-[#159A91] transition-colors">
+                <h3 className="text-base font-bold text-[#2B1B2E] group-hover:text-[#B3542F] transition-colors">
                   {spec.name[language]}
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
@@ -282,7 +282,7 @@ export const Home: React.FC<HomeProps> = ({
                 </div>
               </div>
 
-              <div className="mt-6 flex items-center justify-between text-xs font-semibold text-[#159A91] pt-2">
+              <div className="mt-6 flex items-center justify-between text-xs font-semibold text-[#B3542F] pt-2">
                 <span>{language === 'ar' ? 'تفاصيل التخصص والأطباء' : 'View Discipline & Doctors'}</span>
                 <ChevronRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
               </div>
@@ -292,15 +292,15 @@ export const Home: React.FC<HomeProps> = ({
       </section>
 
       {/* 3. FEATURED DOCTORS SHOWCASE */}
-      <section className="bg-gradient-to-b from-slate-50 to-[#FAFCFB] py-14 sm:py-20 border-y border-slate-200/70">
+      <section className="bg-gradient-to-b from-slate-50 to-[#FCF8F3] py-14 sm:py-20 border-y border-slate-200/70">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
                 {language === 'ar' ? 'الخبرات السريرية' : 'Medical Leadership'}
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
                 {t('section_doctors_title')}
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-xl">
@@ -309,7 +309,7 @@ export const Home: React.FC<HomeProps> = ({
             </div>
             <button
               onClick={() => onNavigate('doctors')}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#159A91] hover:text-[#123047] transition-colors whitespace-nowrap shrink-0 group"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#B3542F] hover:text-[#2B1B2E] transition-colors whitespace-nowrap shrink-0 group"
             >
               <span>{t('action_explore_doctors')}</span>
               <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
@@ -332,20 +332,20 @@ export const Home: React.FC<HomeProps> = ({
                       referrerPolicy="no-referrer"
                     />
                     <div className="absolute top-3 ltr:left-3 rtl:right-3">
-                      <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#123047]/90 text-white shadow-sm">
+                      <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#2B1B2E]/90 text-white shadow-sm">
                         {doc.specialtyName[language]}
                       </span>
                     </div>
                   </div>
 
                   <div className="p-5 space-y-2">
-                    <h3 className="text-base font-bold text-[#123047] leading-snug">
+                    <h3 className="text-base font-bold text-[#2B1B2E] leading-snug">
                       {doc.name[language]}
                     </h3>
                     <p className="text-xs text-slate-500 font-medium line-clamp-1">
                       {doc.title[language]}
                     </p>
-                    <p className="text-xs text-[#159A91] font-semibold line-clamp-1">
+                    <p className="text-xs text-[#B3542F] font-semibold line-clamp-1">
                       {doc.qualifications[language]}
                     </p>
 
@@ -365,7 +365,7 @@ export const Home: React.FC<HomeProps> = ({
                 <div className="p-5 pt-0 space-y-2">
                   <button
                     onClick={() => onSelectDoctor(doc)}
-                    className="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#123047] text-xs font-semibold transition-colors"
+                    className="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#2B1B2E] text-xs font-semibold transition-colors"
                   >
                     {t('action_view_profile')}
                   </button>
@@ -389,10 +389,10 @@ export const Home: React.FC<HomeProps> = ({
       {/* 4. THE AL NURA DISTINCTION (WHY CHOOSE US) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
             {language === 'ar' ? 'فلسفة الرعاية المتميزة' : 'Clinical Standards'}
           </span>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
             {t('section_why_choose_title')}
           </h2>
           <p className="text-xs sm:text-sm text-slate-500 mt-2">
@@ -406,10 +406,10 @@ export const Home: React.FC<HomeProps> = ({
           {/* Card 1: Advanced Suites with Image */}
           <div className="md:col-span-2 rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between">
             <div className="p-6 sm:p-8 space-y-3">
-              <span className="text-xs font-bold text-[#159A91] uppercase tracking-wider">
+              <span className="text-xs font-bold text-[#B3542F] uppercase tracking-wider">
                 01. Precision Architecture
               </span>
-              <h3 className="text-xl sm:text-2xl font-bold text-[#123047]">
+              <h3 className="text-xl sm:text-2xl font-bold text-[#2B1B2E]">
                 {language === 'ar' ? 'أجنحة طبية واستشارية خاصة متطورة' : 'State-of-the-Art Private Diagnostic Suites'}
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-xl">
@@ -429,12 +429,12 @@ export const Home: React.FC<HomeProps> = ({
           </div>
 
           {/* Card 2: Zero Queue Guarantee */}
-          <div className="rounded-2xl border border-slate-200 bg-[#E8F5F2]/50 p-6 sm:p-8 flex flex-col justify-between shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-[#F7EEE3]/50 p-6 sm:p-8 flex flex-col justify-between shadow-sm">
             <div className="space-y-4">
-              <span className="text-xs font-bold text-[#159A91] uppercase tracking-wider">
+              <span className="text-xs font-bold text-[#B3542F] uppercase tracking-wider">
                 02. Dedicated Attention
               </span>
-              <h3 className="text-xl font-bold text-[#123047]">
+              <h3 className="text-xl font-bold text-[#2B1B2E]">
                 {language === 'ar' ? 'انعدام أوقات الانتظار واحترام وقتك' : 'Zero Waiting Queue Protocol'}
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -444,27 +444,27 @@ export const Home: React.FC<HomeProps> = ({
               </p>
               <div className="pt-2 space-y-2 text-xs text-slate-700">
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#159A91]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#B3542F]" />
                   <span>{language === 'ar' ? 'استشارة استشارية كافية لمدة ٣٠-٤٥ دقيقة' : 'Comprehensive 30–45 min consultations'}</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#159A91]" />
+                  <CheckCircle2 className="w-4 h-4 text-[#B3542F]" />
                   <span>{language === 'ar' ? 'فريق تنسيق مخصص لمتابعة كل مريض' : 'Dedicated patient concierge liaison'}</span>
                 </div>
               </div>
             </div>
 
-            <div className="mt-8 pt-4 border-t border-slate-200 text-xs font-semibold text-[#159A91]">
+            <div className="mt-8 pt-4 border-t border-slate-200 text-xs font-semibold text-[#B3542F]">
               {language === 'ar' ? 'خدمة متميزة في كل زيارة' : 'Guaranteed Consultation Timelines'}
             </div>
           </div>
 
           {/* Card 3: Western Board Faculty */}
           <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm space-y-3">
-            <span className="text-xs font-bold text-[#159A91] uppercase tracking-wider">
+            <span className="text-xs font-bold text-[#B3542F] uppercase tracking-wider">
               03. World-Class Clinicians
             </span>
-            <h3 className="text-lg sm:text-xl font-bold text-[#123047]">
+            <h3 className="text-lg sm:text-xl font-bold text-[#2B1B2E]">
               {language === 'ar' ? 'استشاريون يحملون البورد الأمريكي والأوروبي' : 'Internationally Board-Certified Consultants'}
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -485,10 +485,10 @@ export const Home: React.FC<HomeProps> = ({
               />
             </div>
             <div className="p-6 sm:p-8 space-y-3">
-              <span className="text-xs font-bold text-[#159A91] uppercase tracking-wider">
+              <span className="text-xs font-bold text-[#B3542F] uppercase tracking-wider">
                 04. Rapid Insights
               </span>
-              <h3 className="text-lg sm:text-xl font-bold text-[#123047]">
+              <h3 className="text-lg sm:text-xl font-bold text-[#2B1B2E]">
                 {language === 'ar' ? 'مختبر تشخيصي آلي متطور بنتائج في نفس اليوم' : 'In-House CAP Automated Laboratory Wing'}
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -496,7 +496,7 @@ export const Home: React.FC<HomeProps> = ({
                   ? 'تحاليل الدم الشاملة والهرمونات ووظائف الأعضاء تصدر خلال ساعات قليلة لمناقشتها مباشرة مع طبيبك دون الحاجة للعودة في يوم آخر.'
                   : 'Automated analyzers produce routine biochemistry, hematology, and hormonal assays within 2 to 4 hours for immediate physician action.'}
               </p>
-              <div className="text-xs font-semibold text-[#159A91] pt-1">
+              <div className="text-xs font-semibold text-[#B3542F] pt-1">
                 {language === 'ar' ? 'دقة متناهية وسرعة فائقة' : 'Gold-Standard Analytical Accuracy'}
               </div>
             </div>
@@ -509,10 +509,10 @@ export const Home: React.FC<HomeProps> = ({
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
               {language === 'ar' ? 'العلاجات المتقدمة' : 'Signature Procedures'}
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
               {t('section_services_title')}
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-xl">
@@ -521,7 +521,7 @@ export const Home: React.FC<HomeProps> = ({
           </div>
           <button
             onClick={() => onNavigate('services')}
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#159A91] hover:text-[#123047] transition-colors whitespace-nowrap shrink-0 group"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#B3542F] hover:text-[#2B1B2E] transition-colors whitespace-nowrap shrink-0 group"
           >
             <span>{t('action_view_all_services')}</span>
             <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
@@ -533,11 +533,11 @@ export const Home: React.FC<HomeProps> = ({
             <div
               key={srv.id}
               onClick={() => onSelectService(srv)}
-              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#159A91]/40 transition-all cursor-pointer group flex flex-col justify-between"
+              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#B3542F]/40 transition-all cursor-pointer group flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between text-xs text-slate-500 mb-2">
-                  <span className="font-semibold text-[#159A91]">
+                  <span className="font-semibold text-[#B3542F]">
                     {language === 'ar' ? 'إجراء تخصصي' : 'Specialized Care'}
                   </span>
                   <span className="flex items-center gap-1 text-[11px]">
@@ -545,7 +545,7 @@ export const Home: React.FC<HomeProps> = ({
                     <span>{srv.durationMinutes} {language === 'ar' ? 'دقيقة' : 'mins'}</span>
                   </span>
                 </div>
-                <h3 className="text-base sm:text-lg font-bold text-[#123047] group-hover:text-[#159A91] transition-colors">
+                <h3 className="text-base sm:text-lg font-bold text-[#2B1B2E] group-hover:text-[#B3542F] transition-colors">
                   {srv.title[language]}
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
@@ -556,14 +556,14 @@ export const Home: React.FC<HomeProps> = ({
                 <div className="mt-4 space-y-1.5">
                   {srv.benefits.slice(0, 2).map((b, idx) => (
                     <div key={idx} className="flex items-center gap-2 text-xs text-slate-700">
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#159A91] shrink-0" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-[#B3542F] shrink-0" />
                       <span className="line-clamp-1">{b[language]}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
-              <div className="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-[#159A91]">
+              <div className="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-[#B3542F]">
                 <span>{language === 'ar' ? 'عرض تفاصيل الفحص والتعليمات' : 'View Procedure Details & Prep'}</span>
                 <ChevronRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
               </div>
@@ -578,10 +578,10 @@ export const Home: React.FC<HomeProps> = ({
           
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
                 {language === 'ar' ? 'شبكة الفروع' : 'Center Locations'}
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
                 {t('section_branches_title')}
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-xl">
@@ -590,7 +590,7 @@ export const Home: React.FC<HomeProps> = ({
             </div>
             <button
               onClick={() => onNavigate('branches')}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#159A91] hover:text-[#123047] transition-colors whitespace-nowrap shrink-0 group"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#B3542F] hover:text-[#2B1B2E] transition-colors whitespace-nowrap shrink-0 group"
             >
               <span>{t('action_view_branches')}</span>
               <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
@@ -612,7 +612,7 @@ export const Home: React.FC<HomeProps> = ({
                       referrerPolicy="no-referrer"
                     />
                     <div className="absolute top-3 ltr:left-3 rtl:right-3">
-                      <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#123047]/90 text-white">
+                      <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#2B1B2E]/90 text-white">
                         {branch.emirate[language]}
                       </span>
                     </div>
@@ -624,7 +624,7 @@ export const Home: React.FC<HomeProps> = ({
                       <BranchStatusBadge branch={branch} showDetails={true} />
                     </div>
 
-                    <h3 className="text-base font-bold text-[#123047] leading-tight">
+                    <h3 className="text-base font-bold text-[#2B1B2E] leading-tight">
                       {branch.name[language]}
                     </h3>
                     <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
@@ -642,7 +642,7 @@ export const Home: React.FC<HomeProps> = ({
                         <span className="font-semibold text-slate-800">
                           {language === 'ar' ? 'الهاتف:' : 'Phone:'}
                         </span>
-                        <a href={`tel:${branch.phone}`} className="text-[#159A91] font-semibold">
+                        <a href={`tel:${branch.phone}`} className="text-[#B3542F] font-semibold">
                           {branch.phoneDisplay}
                         </a>
                       </div>
@@ -653,7 +653,7 @@ export const Home: React.FC<HomeProps> = ({
                 <div className="p-5 pt-0 space-y-2">
                   <button
                     onClick={() => onSelectBranch(branch)}
-                    className="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#123047] text-xs font-semibold transition-colors"
+                    className="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#2B1B2E] text-xs font-semibold transition-colors"
                   >
                     {language === 'ar' ? 'عرض تفاصيل الفرع وجدول الساعات' : 'View Schedule & Details'}
                   </button>
@@ -664,7 +664,7 @@ export const Home: React.FC<HomeProps> = ({
                     rel="noopener noreferrer"
                     className="w-full py-2 px-3 rounded-xl border border-slate-200 hover:border-slate-300 text-slate-700 text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors"
                   >
-                    <Navigation className="w-3.5 h-3.5 text-[#159A91]" />
+                    <Navigation className="w-3.5 h-3.5 text-[#B3542F]" />
                     <span>{t('action_get_directions')}</span>
                   </a>
                 </div>
@@ -678,9 +678,9 @@ export const Home: React.FC<HomeProps> = ({
 
       {/* 7. HOW TO BOOK VIA WHATSAPP (3 EASY STEPS) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="bg-[#123047] text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden shadow-xl">
+        <div className="bg-[#2B1B2E] text-white rounded-3xl p-8 sm:p-12 relative overflow-hidden shadow-xl">
           <div className="max-w-3xl space-y-3 mb-10">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
               WhatsApp Scheduling
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
@@ -694,7 +694,7 @@ export const Home: React.FC<HomeProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
             {/* Step 1 */}
             <div className="p-5 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm space-y-3">
-              <div className="w-9 h-9 rounded-xl bg-[#159A91] text-white flex items-center justify-center font-bold text-sm">
+              <div className="w-9 h-9 rounded-xl bg-[#B3542F] text-white flex items-center justify-center font-bold text-sm">
                 1
               </div>
               <h3 className="text-base font-bold text-white">
@@ -724,7 +724,7 @@ export const Home: React.FC<HomeProps> = ({
 
             {/* Step 3 */}
             <div className="p-5 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm space-y-3">
-              <div className="w-9 h-9 rounded-xl bg-[#159A91] text-white flex items-center justify-center font-bold text-sm">
+              <div className="w-9 h-9 rounded-xl bg-[#B3542F] text-white flex items-center justify-center font-bold text-sm">
                 3
               </div>
               <h3 className="text-base font-bold text-white">
@@ -744,7 +744,7 @@ export const Home: React.FC<HomeProps> = ({
             </span>
             <button
               onClick={() => onNavigate('booking')}
-              className="py-3 px-6 rounded-xl bg-[#159A91] hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors shrink-0 shadow-sm"
+              className="py-3 px-6 rounded-xl bg-[#B3542F] hover:bg-emerald-600 text-white text-xs sm:text-sm font-semibold transition-colors shrink-0 shadow-sm"
             >
               {t('action_book_appointment')}
             </button>
@@ -756,10 +756,10 @@ export const Home: React.FC<HomeProps> = ({
       {/* 8. INSURANCE PARTNERS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
             {language === 'ar' ? 'التغطية التأمينية' : 'Direct Billing'}
           </span>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
             {t('section_insurance_title')}
           </h2>
           <p className="text-xs sm:text-sm text-slate-500 mt-2">
@@ -772,9 +772,9 @@ export const Home: React.FC<HomeProps> = ({
             <div
               key={ins.id}
               onClick={() => onNavigate('insurance')}
-              className="p-4 rounded-xl border border-slate-200 bg-white hover:border-[#159A91] hover:shadow-sm transition-all cursor-pointer text-center space-y-1.5 group"
+              className="p-4 rounded-xl border border-slate-200 bg-white hover:border-[#B3542F] hover:shadow-sm transition-all cursor-pointer text-center space-y-1.5 group"
             >
-              <div className="h-8 flex items-center justify-center font-extrabold tracking-wider text-sm text-slate-800 group-hover:text-[#159A91] transition-colors">
+              <div className="h-8 flex items-center justify-center font-extrabold tracking-wider text-sm text-slate-800 group-hover:text-[#B3542F] transition-colors">
                 {ins.logoText}
               </div>
               <div className="text-[11px] font-semibold text-slate-700 truncate">
@@ -790,7 +790,7 @@ export const Home: React.FC<HomeProps> = ({
         <div className="mt-6 text-center">
           <button
             onClick={() => onNavigate('insurance')}
-            className="text-xs font-semibold text-[#159A91] hover:underline"
+            className="text-xs font-semibold text-[#B3542F] hover:underline"
           >
             {language === 'ar' ? 'عرض كافة تفاصيل شبكات التأمين وبطاقات التغطية ←' : 'View Full Insurance Details & Pre-Approval Guidelines →'}
           </button>
@@ -798,13 +798,13 @@ export const Home: React.FC<HomeProps> = ({
       </section>
 
       {/* 9. PATIENT REFLECTIONS (TESTIMONIALS) */}
-      <section className="bg-gradient-to-b from-[#E8F5F2]/40 to-transparent py-14 sm:py-20 border-y border-slate-200/70">
+      <section className="bg-gradient-to-b from-[#F7EEE3]/40 to-transparent py-14 sm:py-20 border-y border-slate-200/70">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
               {language === 'ar' ? 'ثقة مرضانا' : 'Patient Experience'}
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
               {t('section_testimonials_title')}
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-2">
@@ -830,10 +830,10 @@ export const Home: React.FC<HomeProps> = ({
                 </div>
 
                 <div className="pt-3 border-t border-slate-100 space-y-0.5">
-                  <strong className="text-xs font-bold text-[#123047] block">
+                  <strong className="text-xs font-bold text-[#2B1B2E] block">
                     {test.patientName[language]}
                   </strong>
-                  <div className="text-[11px] text-[#159A91] font-medium">
+                  <div className="text-[11px] text-[#B3542F] font-medium">
                     {test.serviceReceived[language]}
                   </div>
                   <div className="text-[10px] text-slate-400">
@@ -854,10 +854,10 @@ export const Home: React.FC<HomeProps> = ({
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
               {language === 'ar' ? 'التثقيف الطبي' : 'Clinical Education'}
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
               {t('section_articles_title')}
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-xl">
@@ -866,7 +866,7 @@ export const Home: React.FC<HomeProps> = ({
           </div>
           <button
             onClick={() => onNavigate('blog')}
-            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#159A91] hover:text-[#123047] transition-colors whitespace-nowrap shrink-0 group"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#B3542F] hover:text-[#2B1B2E] transition-colors whitespace-nowrap shrink-0 group"
           >
             <span>{language === 'ar' ? 'استعراض كافة المقالات' : 'View All Articles'}</span>
             <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
@@ -878,15 +878,15 @@ export const Home: React.FC<HomeProps> = ({
             <div
               key={art.id}
               onClick={() => onSelectArticle(art)}
-              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#159A91]/40 transition-all cursor-pointer group flex flex-col justify-between"
+              className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#B3542F]/40 transition-all cursor-pointer group flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center gap-2 text-[11px] text-slate-400 mb-2 font-medium">
-                  <span className="text-[#159A91] font-semibold">{art.category[language]}</span>
+                  <span className="text-[#B3542F] font-semibold">{art.category[language]}</span>
                   <span>·</span>
                   <span>{art.readTimeMinutes} {language === 'ar' ? 'دقائق' : 'mins'}</span>
                 </div>
-                <h3 className="text-base font-bold text-[#123047] group-hover:text-[#159A91] transition-colors leading-snug">
+                <h3 className="text-base font-bold text-[#2B1B2E] group-hover:text-[#B3542F] transition-colors leading-snug">
                   {art.title[language]}
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 mt-2 line-clamp-3 leading-relaxed">
@@ -896,7 +896,7 @@ export const Home: React.FC<HomeProps> = ({
 
               <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
                 <span className="font-semibold text-slate-700 truncate">{art.authorName[language]}</span>
-                <span className="text-[#159A91] font-semibold">{t('action_read_article')}</span>
+                <span className="text-[#B3542F] font-semibold">{t('action_read_article')}</span>
               </div>
             </div>
           ))}
@@ -906,10 +906,10 @@ export const Home: React.FC<HomeProps> = ({
       {/* 11. FREQUENTLY ASKED QUESTIONS */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-10">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
             {language === 'ar' ? 'المساعدة والإرشادات' : 'Patient Support'}
           </span>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#123047] tracking-tight mt-1">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2B1B2E] tracking-tight mt-1">
             {t('section_faq_title')}
           </h2>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
@@ -927,13 +927,13 @@ export const Home: React.FC<HomeProps> = ({
               >
                 <button
                   onClick={() => setOpenFaqId(isOpen ? null : faq.id)}
-                  className="w-full text-left rtl:text-right p-4 sm:p-5 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#123047] hover:bg-slate-50/70 transition-colors"
+                  className="w-full text-left rtl:text-right p-4 sm:p-5 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#2B1B2E] hover:bg-slate-50/70 transition-colors"
                   aria-expanded={isOpen}
                 >
                   <span>{faq.question[language]}</span>
                   <ChevronDown
                     className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${
-                      isOpen ? 'rotate-180 text-[#159A91]' : ''
+                      isOpen ? 'rotate-180 text-[#B3542F]' : ''
                     }`}
                   />
                 </button>
@@ -950,7 +950,7 @@ export const Home: React.FC<HomeProps> = ({
         <div className="mt-8 text-center">
           <button
             onClick={() => onNavigate('faq')}
-            className="text-xs font-semibold text-[#159A91] hover:underline"
+            className="text-xs font-semibold text-[#B3542F] hover:underline"
           >
             {language === 'ar' ? 'استعراض كافة الأسئلة الشائعة وتصنيفاتها ←' : 'Browse All Categorized FAQs →'}
           </button>
@@ -959,7 +959,7 @@ export const Home: React.FC<HomeProps> = ({
 
       {/* 12. BOTTOM CONCIERGE CTA BANNER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="rounded-3xl bg-gradient-to-r from-[#123047] to-[#159A91] text-white p-8 sm:p-12 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="rounded-3xl bg-gradient-to-r from-[#2B1B2E] to-[#B3542F] text-white p-8 sm:p-12 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="space-y-3 max-w-xl text-center md:text-left rtl:md:text-right">
             <span className="text-xs font-bold uppercase tracking-wider text-emerald-300">
               {language === 'ar' ? 'فريق خدمة المراجعين على مدار اليوم' : 'Dedicated Healthcare Concierge'}
@@ -977,7 +977,7 @@ export const Home: React.FC<HomeProps> = ({
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0 w-full sm:w-auto">
             <button
               onClick={() => onNavigate('booking')}
-              className="py-3.5 px-6 rounded-xl bg-white hover:bg-slate-100 text-[#123047] text-xs sm:text-sm font-bold shadow-md transition-colors text-center"
+              className="py-3.5 px-6 rounded-xl bg-white hover:bg-slate-100 text-[#2B1B2E] text-xs sm:text-sm font-bold shadow-md transition-colors text-center"
             >
               {t('action_book_appointment')}
             </button>

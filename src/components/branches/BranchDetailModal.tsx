@@ -62,7 +62,7 @@ export const BranchDetailModal: React.FC<BranchDetailModalProps> = ({
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#123047] via-[#123047]/60 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#2B1B2E] via-[#2B1B2E]/60 to-transparent" />
           <div className="absolute bottom-4 ltr:left-6 rtl:right-6 right-6">
             <span className="text-xs font-semibold text-emerald-300 uppercase tracking-wider">
               {branch.emirate[language]} · {branch.area[language]}
@@ -82,7 +82,7 @@ export const BranchDetailModal: React.FC<BranchDetailModalProps> = ({
           {/* Address & Navigation */}
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80">
             <div className="flex items-start gap-2.5 text-xs text-slate-700">
-              <MapPin className="w-4 h-4 text-[#159A91] shrink-0 mt-0.5" />
+              <MapPin className="w-4 h-4 text-[#B3542F] shrink-0 mt-0.5" />
               <div>
                 <strong className="block text-slate-900 font-semibold">{branch.fullAddress[language]}</strong>
                 <span className="text-slate-500">{branch.phoneDisplay}</span>
@@ -92,7 +92,7 @@ export const BranchDetailModal: React.FC<BranchDetailModalProps> = ({
               href={branch.googleMapsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-[#123047] hover:bg-[#159A91] text-white text-xs font-medium transition-colors shrink-0"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs font-medium transition-colors shrink-0"
             >
               <Navigation className="w-3.5 h-3.5" />
               <span>{language === 'ar' ? 'فتح في خرائط جوجل' : 'Google Maps'}</span>
@@ -102,7 +102,7 @@ export const BranchDetailModal: React.FC<BranchDetailModalProps> = ({
           {/* Weekly Schedule Table */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
-              <Clock className="w-3.5 h-3.5 text-[#159A91]" />
+              <Clock className="w-3.5 h-3.5 text-[#B3542F]" />
               <span>{language === 'ar' ? 'ساعات العمل الأسبوعية (توقيت الإمارات)' : 'Weekly Operational Schedule (UAE Time)'}</span>
             </h4>
             <div className="border border-slate-200 rounded-xl overflow-hidden divide-y divide-slate-100 text-xs">
@@ -145,8 +145,8 @@ export const BranchDetailModal: React.FC<BranchDetailModalProps> = ({
           {/* Parking & Accessibility */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
             <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-              <div className="font-semibold text-[#123047] flex items-center gap-1.5">
-                <Car className="w-4 h-4 text-[#159A91]" />
+              <div className="font-semibold text-[#2B1B2E] flex items-center gap-1.5">
+                <Car className="w-4 h-4 text-[#B3542F]" />
                 <span>{language === 'ar' ? 'مواقف السيارات وصف السيارات' : 'Valet & Visitor Parking'}</span>
               </div>
               <p className="text-slate-600 leading-relaxed text-[11px]">
@@ -155,8 +155,8 @@ export const BranchDetailModal: React.FC<BranchDetailModalProps> = ({
             </div>
 
             <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-              <div className="font-semibold text-[#123047] flex items-center gap-1.5">
-                <Accessibility className="w-4 h-4 text-[#159A91]" />
+              <div className="font-semibold text-[#2B1B2E] flex items-center gap-1.5">
+                <Accessibility className="w-4 h-4 text-[#B3542F]" />
                 <span>{language === 'ar' ? 'تسهيلات أصحاب الهمم' : 'Accessibility Features'}</span>
               </div>
               <p className="text-slate-600 leading-relaxed text-[11px]">
@@ -172,9 +172,9 @@ export const BranchDetailModal: React.FC<BranchDetailModalProps> = ({
                 onBookAtBranch(branch.id, branch);
                 onClose();
               }}
-              className="flex-1 py-3 px-4 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
+              className="flex-1 py-3 px-4 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
             >
-              <Calendar className="w-4 h-4 text-[#159A91]" />
+              <Calendar className="w-4 h-4 text-[#B3542F]" />
               <span>{language === 'ar' ? 'حجز موعد في هذا الفرع' : 'Book at this Branch'}</span>
             </button>
 

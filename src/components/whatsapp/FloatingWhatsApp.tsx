@@ -49,7 +49,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onNavigate }
       {isOpen && (
         <div className="mb-3 w-80 max-w-[calc(100vw-2rem)] bg-white border border-slate-200/90 rounded-2xl shadow-2xl overflow-hidden transition-all animate-in fade-in slide-in-from-bottom-3 duration-200">
           {/* Header */}
-          <div className="bg-[#123047] text-white p-4 flex items-start justify-between gap-3">
+          <div className="bg-[#2B1B2E] text-white p-4 flex items-start justify-between gap-3">
             <div>
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-400" />
@@ -58,7 +58,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onNavigate }
               <p className="text-white/80 text-xs mt-1 leading-snug">
                 {t('whatsapp_popup_desc')}
               </p>
-              <div className="mt-2 inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-white/10 text-[11px] text-[#159A91] font-mono">
+              <div className="mt-2 inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-white/10 text-[11px] text-[#B3542F] font-mono">
                 {WHATSAPP_CONFIG.displayFormatted}
               </div>
             </div>
@@ -72,25 +72,25 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onNavigate }
           </div>
 
           {/* Body Options */}
-          <div className="p-3 space-y-2 bg-[#FAFCFB]">
+          <div className="p-3 space-y-2 bg-[#FCF8F3]">
             {quickOptions.map((opt, idx) => {
               const Icon = opt.icon;
               return (
                 <button
                   key={idx}
                   onClick={opt.action}
-                  className="w-full text-left rtl:text-right p-3 rounded-xl border border-slate-200/80 bg-white hover:bg-[#E8F5F2] hover:border-[#159A91]/40 transition-all flex items-center justify-between gap-3 group"
+                  className="w-full text-left rtl:text-right p-3 rounded-xl border border-slate-200/80 bg-white hover:bg-[#F7EEE3] hover:border-[#B3542F]/40 transition-all flex items-center justify-between gap-3 group"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-lg bg-[#E8F5F2] text-[#159A91] flex items-center justify-center shrink-0 group-hover:bg-[#159A91] group-hover:text-white transition-colors">
+                    <div className="w-8 h-8 rounded-lg bg-[#F7EEE3] text-[#B3542F] flex items-center justify-center shrink-0 group-hover:bg-[#B3542F] group-hover:text-white transition-colors">
                       <Icon className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="text-xs font-semibold text-[#123047]">{opt.title}</div>
+                      <div className="text-xs font-semibold text-[#2B1B2E]">{opt.title}</div>
                       <div className="text-[11px] text-slate-500">{opt.subtitle}</div>
                     </div>
                   </div>
-                  <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-[#159A91] rtl:rotate-180 transition-transform" />
+                  <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-[#B3542F] rtl:rotate-180 transition-transform" />
                 </button>
               );
             })}

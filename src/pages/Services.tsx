@@ -36,10 +36,10 @@ export const Services: React.FC<ServicesPageProps> = ({
       
       {/* Header */}
       <div className="space-y-2">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'الخدمات والإجراءات التشخيصية' : 'Diagnostic Protocols & Therapies'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'الخدمات الطبية والفحوصات التخصصية' : 'Clinical Services & Treatments'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-2xl">
@@ -58,14 +58,14 @@ export const Services: React.FC<ServicesPageProps> = ({
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder={language === 'ar' ? 'ابحث عن خدمة أو فحص طبي...' : 'Search clinical service or test...'}
-            className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#159A91]"
+            className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#B3542F]"
           />
         </div>
 
         <select
           value={selectedSpecialty}
           onChange={(e) => setSelectedSpecialty(e.target.value)}
-          className="py-2.5 px-3 rounded-xl border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none max-w-xs"
+          className="py-2.5 px-3 rounded-xl border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none max-w-xs"
         >
           <option value="">{language === 'ar' ? 'جميع التخصصات' : 'All Specialties'}</option>
           {SPECIALTIES.map((s) => (
@@ -85,7 +85,7 @@ export const Services: React.FC<ServicesPageProps> = ({
           >
             <div>
               <div className="flex items-center justify-between text-xs text-slate-500 mb-2">
-                <span className="font-semibold text-[#159A91]">
+                <span className="font-semibold text-[#B3542F]">
                   {language === 'ar' ? 'رعاية تخصصية' : 'Specialized Care'}
                 </span>
                 <span className="flex items-center gap-1 text-[11px] font-medium">
@@ -96,7 +96,7 @@ export const Services: React.FC<ServicesPageProps> = ({
 
               <h3
                 onClick={() => onSelectService(srv)}
-                className="text-lg font-bold text-[#123047] group-hover:text-[#159A91] transition-colors cursor-pointer"
+                className="text-lg font-bold text-[#2B1B2E] group-hover:text-[#B3542F] transition-colors cursor-pointer"
               >
                 {srv.title[language]}
               </h3>
@@ -109,7 +109,7 @@ export const Services: React.FC<ServicesPageProps> = ({
               <div className="mt-4 space-y-1.5">
                 {srv.benefits.map((b, idx) => (
                   <div key={idx} className="flex items-start gap-2 text-xs text-slate-700">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#159A91] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#B3542F] shrink-0 mt-0.5" />
                     <span>{b[language]}</span>
                   </div>
                 ))}
@@ -120,7 +120,7 @@ export const Services: React.FC<ServicesPageProps> = ({
             <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
               <button
                 onClick={() => onSelectService(srv)}
-                className="text-xs font-semibold text-[#159A91] hover:underline flex items-center gap-1"
+                className="text-xs font-semibold text-[#B3542F] hover:underline flex items-center gap-1"
               >
                 <span>{language === 'ar' ? 'تعليمات الاستعداد والتفاصيل' : 'Preparation & FAQs'}</span>
                 <ChevronRight className="w-3.5 h-3.5 rtl:rotate-180" />
@@ -128,9 +128,9 @@ export const Services: React.FC<ServicesPageProps> = ({
 
               <button
                 onClick={() => onBookService(srv.id, srv.specialtyId)}
-                className="py-2 px-4 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-xs font-semibold transition-colors flex items-center gap-1.5"
+                className="py-2 px-4 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs font-semibold transition-colors flex items-center gap-1.5"
               >
-                <Calendar className="w-3.5 h-3.5 text-[#159A91]" />
+                <Calendar className="w-3.5 h-3.5 text-[#B3542F]" />
                 <span>{language === 'ar' ? 'حجز الفحص' : 'Book Test'}</span>
               </button>
             </div>

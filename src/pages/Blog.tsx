@@ -32,10 +32,10 @@ export const Blog: React.FC<BlogPageProps> = ({ onSelectArticle }) => {
       
       {/* Header */}
       <div className="space-y-2">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'المكتبة والتثقيف الصحي' : 'Clinical Health Insights'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'المقالات والرؤى الطبية الموثوقة' : 'Medical Articles & Wellness Library'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-2xl">
@@ -54,14 +54,14 @@ export const Blog: React.FC<BlogPageProps> = ({ onSelectArticle }) => {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder={language === 'ar' ? 'ابحث في المقالات أو المواضيع الطبية...' : 'Search medical articles...'}
-            className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 focus:border-[#159A91] focus:outline-none"
+            className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 focus:border-[#B3542F] focus:outline-none"
           />
         </div>
 
         <select
           value={selectedCategory}
           onChange={(e) => setSelectedCategory(e.target.value)}
-          className="py-2.5 px-3 rounded-xl border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none max-w-xs"
+          className="py-2.5 px-3 rounded-xl border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none max-w-xs"
         >
           <option value="">{language === 'ar' ? 'جميع الأقسام' : 'All Categories'}</option>
           {categories.map((c) => (
@@ -76,11 +76,11 @@ export const Blog: React.FC<BlogPageProps> = ({ onSelectArticle }) => {
           <div
             key={art.id}
             onClick={() => onSelectArticle(art)}
-            className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#159A91]/40 transition-all cursor-pointer group flex flex-col justify-between"
+            className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md hover:border-[#B3542F]/40 transition-all cursor-pointer group flex flex-col justify-between"
           >
             <div>
               <div className="flex items-center gap-2 text-[11px] text-slate-400 mb-2 font-medium">
-                <span className="text-[#159A91] font-semibold">{art.category[language]}</span>
+                <span className="text-[#B3542F] font-semibold">{art.category[language]}</span>
                 <span>·</span>
                 <span className="flex items-center gap-1">
                   <Clock className="w-3 h-3" />
@@ -88,7 +88,7 @@ export const Blog: React.FC<BlogPageProps> = ({ onSelectArticle }) => {
                 </span>
               </div>
 
-              <h3 className="text-base font-bold text-[#123047] group-hover:text-[#159A91] transition-colors leading-snug">
+              <h3 className="text-base font-bold text-[#2B1B2E] group-hover:text-[#B3542F] transition-colors leading-snug">
                 {art.title[language]}
               </h3>
 
@@ -99,7 +99,7 @@ export const Blog: React.FC<BlogPageProps> = ({ onSelectArticle }) => {
 
             <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
               <span className="font-semibold text-slate-700 truncate">{art.authorName[language]}</span>
-              <span className="text-[#159A91] font-semibold flex items-center gap-1">
+              <span className="text-[#B3542F] font-semibold flex items-center gap-1">
                 <span>{language === 'ar' ? 'قراءة' : 'Read'}</span>
                 <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
               </span>

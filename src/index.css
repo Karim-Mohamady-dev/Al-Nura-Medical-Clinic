@@ -2,22 +2,26 @@
 
 @layer base {
   :root {
-    --color-clinic-navy: #123047;
-    --color-clinic-teal: #159A91;
-    --color-clinic-teal-dark: #0f7a73;
-    --color-clinic-mint: #E8F5F2;
-    --color-clinic-bg: #FAFCFB;
-    --color-clinic-gray: #F2F5F6;
-    --color-clinic-text: #243746;
+    --color-clinic-navy: #2B1B2E;
+    --color-clinic-teal: #B3542F;
+    --color-clinic-teal-dark: #8E3F22;
+    --color-clinic-mint: #F7EEE3;
+    --color-clinic-bg: #FCF8F3;
+    --color-clinic-gray: #F2EAE0;
+    --color-clinic-text: #34272E;
   }
 
   html {
     scroll-behavior: smooth;
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-family: 'Karla', system-ui, -apple-system, sans-serif;
   }
 
-  html[dir="rtl"] {
-    font-family: 'Cairo', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.015em; }
+
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] h4 { font-family: 'Noto Sans Arabic', sans-serif; }
+
+html[dir="rtl"] {
+    font-family: 'Noto Sans Arabic', system-ui, -apple-system, sans-serif;
   }
 }
 
@@ -28,7 +32,7 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #F2F5F6;
+  background: #F2EAE0;
 }
 
 ::-webkit-scrollbar-thumb {

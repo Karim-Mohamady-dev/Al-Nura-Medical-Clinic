@@ -86,7 +86,7 @@ export const DoctorDetailModal: React.FC<DoctorDetailModalProps> = ({
         </button>
 
         {/* Modal Header with Portrait & Basic Details */}
-        <div className="p-6 sm:p-8 bg-gradient-to-br from-[#123047] to-[#159A91] text-white rounded-t-2xl">
+        <div className="p-6 sm:p-8 bg-gradient-to-br from-[#2B1B2E] to-[#B3542F] text-white rounded-t-2xl">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
             <div className="w-24 h-24 rounded-2xl overflow-hidden bg-white/10 border-2 border-white/20 shrink-0 shadow-md">
               <img
@@ -129,7 +129,7 @@ export const DoctorDetailModal: React.FC<DoctorDetailModalProps> = ({
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">
               {language === 'ar' ? 'المؤهلات والبوردات الطبية' : 'Board Certifications & Credentials'}
             </h4>
-            <p className="text-sm font-semibold text-[#123047]">
+            <p className="text-sm font-semibold text-[#2B1B2E]">
               {doctor.qualifications[language]}
             </p>
           </div>
@@ -152,7 +152,7 @@ export const DoctorDetailModal: React.FC<DoctorDetailModalProps> = ({
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {doctor.expertise.map((item, idx) => (
                 <div key={idx} className="flex items-center gap-2 text-xs text-slate-700 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#159A91] shrink-0" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#B3542F] shrink-0" />
                   <span>{item[language]}</span>
                 </div>
               ))}
@@ -168,7 +168,7 @@ export const DoctorDetailModal: React.FC<DoctorDetailModalProps> = ({
               {doctor.conditionsTreated.map((cond, idx) => (
                 <span
                   key={idx}
-                  className="px-2.5 py-1 rounded-md text-xs font-medium bg-[#E8F5F2] text-[#123047]"
+                  className="px-2.5 py-1 rounded-md text-xs font-medium bg-[#F7EEE3] text-[#2B1B2E]"
                 >
                   {cond[language]}
                 </span>
@@ -179,7 +179,7 @@ export const DoctorDetailModal: React.FC<DoctorDetailModalProps> = ({
           {/* Branch Availability & Schedule */}
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-              <Building2 className="w-3.5 h-3.5 text-[#159A91]" />
+              <Building2 className="w-3.5 h-3.5 text-[#B3542F]" />
               <span>{language === 'ar' ? 'الفروع وساعات العمل المعتمدة' : 'Practice Locations & Schedule'}</span>
             </h4>
             <p className="text-xs text-slate-700 font-medium">
@@ -187,7 +187,7 @@ export const DoctorDetailModal: React.FC<DoctorDetailModalProps> = ({
             </p>
             <div className="flex flex-wrap gap-2 pt-1 text-xs text-slate-500">
               {doctorBranches.map((b) => (
-                <span key={b.id} className="text-[#159A91] font-semibold">
+                <span key={b.id} className="text-[#B3542F] font-semibold">
                   • {b.name[language]}
                 </span>
               ))}
@@ -201,9 +201,9 @@ export const DoctorDetailModal: React.FC<DoctorDetailModalProps> = ({
                 onBookAppointment(doctor.id, doctor.specialtyId, doctor);
                 onClose();
               }}
-              className="flex-1 py-3 px-4 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
+              className="flex-1 py-3 px-4 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
             >
-              <Calendar className="w-4 h-4 text-[#159A91]" />
+              <Calendar className="w-4 h-4 text-[#B3542F]" />
               <span>{language === 'ar' ? 'حجز موعد في العيادة' : 'Select Doctor & Book'}</span>
             </button>
 

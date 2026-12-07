@@ -37,7 +37,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
   };
 
   return (
-    <header className="sticky top-0 z-40 bg-[#FAFCFB]/95 backdrop-blur-md border-b border-slate-200/80 transition-colors">
+    <header className="sticky top-0 z-40 bg-[#FCF8F3]/95 backdrop-blur-md border-b border-slate-200/80 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-8">
         
         {/* Zone 1: Single text element wordmark */}
@@ -46,21 +46,21 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
           className="text-left rtl:text-right flex items-center gap-2.5 whitespace-nowrap shrink-0 focus-visible:outline-none group"
           aria-label="Al Nura Medical Clinic Home"
         >
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#123047] to-[#159A91] flex items-center justify-center text-white shadow-sm group-hover:shadow transition-shadow">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#2B1B2E] to-[#B3542F] flex items-center justify-center text-white shadow-sm group-hover:shadow transition-shadow">
             <span className="font-extrabold text-lg tracking-tight">N</span>
           </div>
           <div>
-            <span className="text-lg sm:text-xl font-bold tracking-tight text-[#123047] block leading-tight">
+            <span className="text-lg sm:text-xl font-bold tracking-tight text-[#2B1B2E] block leading-tight">
               {language === 'ar' ? 'عيادة النورة الطبية' : 'Al Nura Medical Clinic'}
             </span>
-            <span className="text-[10px] sm:text-[11px] font-medium text-[#159A91] block uppercase tracking-wider">
+            <span className="text-[10px] sm:text-[11px] font-medium text-[#B3542F] block uppercase tracking-wider">
               {language === 'ar' ? 'مركز تخصصي معتمد' : 'Specialized Healthcare UAE'}
             </span>
           </div>
         </button>
 
         {/* Zone 2: 4-5 clean single-line text navigation links */}
-        <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#243746]">
+        <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#34272E]">
           {mainNavItems.map((item) => {
             const isActive = currentPage === item.id;
             return (
@@ -69,8 +69,8 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                 onClick={() => handleNavClick(item.id)}
                 className={`transition-colors whitespace-nowrap shrink-0 py-1 text-sm ${
                   isActive
-                    ? 'text-[#159A91] font-semibold border-b-2 border-[#159A91]'
-                    : 'text-[#243746]/80 hover:text-[#123047]'
+                    ? 'text-[#B3542F] font-semibold border-b-2 border-[#B3542F]'
+                    : 'text-[#34272E]/80 hover:text-[#2B1B2E]'
                 }`}
               >
                 {item.label}
@@ -82,7 +82,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
           <div className="relative">
             <button
               onClick={() => setMoreDropdownOpen(!moreDropdownOpen)}
-              className="flex items-center gap-1 text-[#243746]/80 hover:text-[#123047] transition-colors whitespace-nowrap shrink-0 py-1"
+              className="flex items-center gap-1 text-[#34272E]/80 hover:text-[#2B1B2E] transition-colors whitespace-nowrap shrink-0 py-1"
               aria-expanded={moreDropdownOpen}
             >
               <span>{language === 'ar' ? 'المزيد' : 'More'}</span>
@@ -95,7 +95,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                   <button
                     key={item.id}
                     onClick={() => handleNavClick(item.id)}
-                    className="w-full text-left rtl:text-right px-4 py-2 text-sm text-[#243746] hover:bg-[#E8F5F2] hover:text-[#159A91] transition-colors"
+                    className="w-full text-left rtl:text-right px-4 py-2 text-sm text-[#34272E] hover:bg-[#F7EEE3] hover:text-[#B3542F] transition-colors"
                   >
                     {item.label}
                   </button>
@@ -112,7 +112,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
             href={getQuickChatWhatsAppUrl(language)}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-[#159A91] bg-[#E8F5F2] hover:bg-[#159A91]/15 rounded-lg transition-colors whitespace-nowrap shrink-0"
+            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-[#B3542F] bg-[#F7EEE3] hover:bg-[#B3542F]/15 rounded-lg transition-colors whitespace-nowrap shrink-0"
             title="Chat via WhatsApp (+201017238942)"
           >
             <MessageSquare className="w-3.5 h-3.5" />
@@ -122,16 +122,16 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
           {/* Primary CTA: Book Appointment */}
           <button
             onClick={() => handleNavClick('booking')}
-            className="inline-flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white bg-[#123047] hover:bg-[#159A91] active:scale-[0.98] rounded-xl shadow-sm hover:shadow transition-all whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white bg-[#2B1B2E] hover:bg-[#B3542F] active:scale-[0.98] rounded-xl shadow-sm hover:shadow transition-all whitespace-nowrap shrink-0"
           >
-            <Calendar className="w-4 h-4 text-[#159A91] group-hover:text-white" />
+            <Calendar className="w-4 h-4 text-[#B3542F] group-hover:text-white" />
             <span>{t('action_book_appointment')}</span>
           </button>
 
           {/* Mobile hamburger menu toggle */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 rounded-lg text-[#123047] hover:bg-slate-100 transition-colors focus-visible:outline-none"
+            className="lg:hidden p-2 rounded-lg text-[#2B1B2E] hover:bg-slate-100 transition-colors focus-visible:outline-none"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -141,7 +141,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
 
       {/* Mobile Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-slate-200 bg-[#FAFCFB] px-4 pt-4 pb-6 space-y-3 shadow-xl">
+        <div className="lg:hidden border-t border-slate-200 bg-[#FCF8F3] px-4 pt-4 pb-6 space-y-3 shadow-xl">
           <div className="grid grid-cols-2 gap-2">
             {[...mainNavItems, ...secondaryNavItems].map((item) => {
               const isActive = currentPage === item.id;
@@ -151,8 +151,8 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                   onClick={() => handleNavClick(item.id)}
                   className={`text-left rtl:text-right px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                     isActive
-                      ? 'bg-[#159A91] text-white'
-                      : 'text-[#243746] hover:bg-slate-100'
+                      ? 'bg-[#B3542F] text-white'
+                      : 'text-[#34272E] hover:bg-slate-100'
                   }`}
                 >
                   {item.label}
@@ -167,14 +167,14 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, onNavigate }) => {
                 toggleLanguage();
                 setMobileMenuOpen(false);
               }}
-              className="text-xs font-semibold text-[#159A91] px-3 py-2 rounded-lg bg-[#E8F5F2]"
+              className="text-xs font-semibold text-[#B3542F] px-3 py-2 rounded-lg bg-[#F7EEE3]"
             >
               {language === 'en' ? 'تغيير اللغة إلى العربية' : 'Switch to English'}
             </button>
 
             <a
               href="tel:+97148002568"
-              className="text-xs font-semibold text-[#123047] px-3 py-2 rounded-lg bg-slate-100"
+              className="text-xs font-semibold text-[#2B1B2E] px-3 py-2 rounded-lg bg-slate-100"
             >
               800-ALNURA
             </a>

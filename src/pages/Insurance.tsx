@@ -17,10 +17,10 @@ export const Insurance: React.FC = () => {
       
       {/* Header */}
       <div className="space-y-2 text-center max-w-2xl mx-auto">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'التغطية التأمينية المباشرة' : 'Direct Billing Network'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'شركاء التأمين الصحي والتغطيات' : 'Health Insurance Partners'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500">
@@ -43,7 +43,7 @@ export const Insurance: React.FC = () => {
       </div>
 
       {/* Guide Card */}
-      <div className="bg-gradient-to-br from-[#123047] to-[#159A91] text-white rounded-3xl p-6 sm:p-10 shadow-lg grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+      <div className="bg-gradient-to-br from-[#2B1B2E] to-[#B3542F] text-white rounded-3xl p-6 sm:p-10 shadow-lg grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
         <div className="md:col-span-2 space-y-3">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-xs font-semibold">
             <ShieldCheck className="w-4 h-4" />
@@ -83,7 +83,7 @@ export const Insurance: React.FC = () => {
       {/* Insurance Providers Grid */}
       <div className="space-y-6">
         <div className="flex items-center justify-between">
-          <h2 className="text-lg font-bold text-[#123047]">
+          <h2 className="text-lg font-bold text-[#2B1B2E]">
             {language === 'ar' ? 'شبكات التأمين المعتمدة' : 'Approved Insurance Carriers'}
           </h2>
           <span className="text-xs text-slate-400">
@@ -98,13 +98,13 @@ export const Insurance: React.FC = () => {
               className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-md transition-all flex flex-col justify-between space-y-4"
             >
               <div className="space-y-3">
-                <div className="h-10 flex items-center justify-start text-lg font-extrabold tracking-wider text-[#123047]">
+                <div className="h-10 flex items-center justify-start text-lg font-extrabold tracking-wider text-[#2B1B2E]">
                   {prov.logoText}
                 </div>
-                <h3 className="text-sm font-bold text-[#123047] leading-snug">
+                <h3 className="text-sm font-bold text-[#2B1B2E] leading-snug">
                   {prov.name[language]}
                 </h3>
-                <span className="inline-block text-[11px] font-semibold text-[#159A91] bg-[#E8F5F2] px-2 py-0.5 rounded">
+                <span className="inline-block text-[11px] font-semibold text-[#B3542F] bg-[#F7EEE3] px-2 py-0.5 rounded">
                   {prov.networkTier[language]}
                 </span>
                 <p className="text-xs text-slate-600 leading-relaxed">
@@ -124,8 +124,8 @@ export const Insurance: React.FC = () => {
 
       {/* Insurance FAQ snippet */}
       <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
-        <h3 className="text-base font-bold text-[#123047] flex items-center gap-2">
-          <HelpCircle className="w-5 h-5 text-[#159A91]" />
+        <h3 className="text-base font-bold text-[#2B1B2E] flex items-center gap-2">
+          <HelpCircle className="w-5 h-5 text-[#B3542F]" />
           <span>{language === 'ar' ? 'معلومات هامة لحاملي وثائق التأمين' : 'Essential Insurance Information'}</span>
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-slate-600">

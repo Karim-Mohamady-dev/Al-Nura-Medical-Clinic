@@ -79,10 +79,10 @@ export const PatientResources: React.FC<PatientResourcesProps> = ({ onNavigateBo
       
       {/* Header */}
       <div className="space-y-2 text-center max-w-2xl mx-auto">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'إرشادات المراجعين' : 'Patient Information & Guidelines'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'دليل وموارد المريض' : 'Patient Resources & Care Guide'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500">
@@ -95,10 +95,10 @@ export const PatientResources: React.FC<PatientResourcesProps> = ({ onNavigateBo
       {/* What to Bring Checklist */}
       <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-10 space-y-6">
         <div>
-          <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
             {language === 'ar' ? 'الاستعداد للزيارة' : 'Pre-Visit Checklist'}
           </span>
-          <h2 className="text-xl sm:text-2xl font-bold text-[#123047] mt-1">
+          <h2 className="text-xl sm:text-2xl font-bold text-[#2B1B2E] mt-1">
             {language === 'ar' ? 'ما يجب إحضاره إلى موعدك الطبي' : 'What to Bring to Your Appointment'}
           </h2>
         </div>
@@ -106,11 +106,11 @@ export const PatientResources: React.FC<PatientResourcesProps> = ({ onNavigateBo
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {whatToBring.map((item, idx) => (
             <div key={idx} className="p-4 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-3">
-              <div className="w-8 h-8 rounded-lg bg-[#E8F5F2] text-[#159A91] flex items-center justify-center shrink-0 mt-0.5">
+              <div className="w-8 h-8 rounded-lg bg-[#F7EEE3] text-[#B3542F] flex items-center justify-center shrink-0 mt-0.5">
                 <CheckCircle2 className="w-4 h-4" />
               </div>
               <div className="space-y-1">
-                <h3 className="text-xs sm:text-sm font-bold text-[#123047]">
+                <h3 className="text-xs sm:text-sm font-bold text-[#2B1B2E]">
                   {language === 'ar' ? item.titleAr : item.titleEn}
                 </h3>
                 <p className="text-xs text-slate-500 leading-relaxed">
@@ -128,15 +128,15 @@ export const PatientResources: React.FC<PatientResourcesProps> = ({ onNavigateBo
         {/* Rights */}
         <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 space-y-4">
           <div className="flex items-center gap-2">
-            <Shield className="w-5 h-5 text-[#159A91]" />
-            <h2 className="text-lg font-bold text-[#123047]">
+            <Shield className="w-5 h-5 text-[#B3542F]" />
+            <h2 className="text-lg font-bold text-[#2B1B2E]">
               {language === 'ar' ? 'حقوق المريض' : 'Patient Rights'}
             </h2>
           </div>
           <ul className="space-y-3 text-xs text-slate-600">
             {rights.map((r, idx) => (
               <li key={idx} className="flex items-start gap-2.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#159A91] shrink-0 mt-1.5" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#B3542F] shrink-0 mt-1.5" />
                 <span>{language === 'ar' ? r.ar : r.en}</span>
               </li>
             ))}
@@ -146,8 +146,8 @@ export const PatientResources: React.FC<PatientResourcesProps> = ({ onNavigateBo
         {/* Responsibilities */}
         <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-8 space-y-4">
           <div className="flex items-center gap-2">
-            <FileText className="w-5 h-5 text-[#123047]" />
-            <h2 className="text-lg font-bold text-[#123047]">
+            <FileText className="w-5 h-5 text-[#2B1B2E]" />
+            <h2 className="text-lg font-bold text-[#2B1B2E]">
               {language === 'ar' ? 'مسؤوليات المريض' : 'Patient Responsibilities'}
             </h2>
           </div>
@@ -164,13 +164,13 @@ export const PatientResources: React.FC<PatientResourcesProps> = ({ onNavigateBo
       </div>
 
       {/* Accessibility & Special Accommodations */}
-      <div className="p-6 sm:p-8 rounded-3xl bg-[#E8F5F2] border border-[#159A91]/20 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div className="p-6 sm:p-8 rounded-3xl bg-[#F7EEE3] border border-[#B3542F]/20 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div className="flex items-start gap-4">
-          <div className="w-12 h-12 rounded-2xl bg-white text-[#159A91] flex items-center justify-center shrink-0 shadow-sm">
+          <div className="w-12 h-12 rounded-2xl bg-white text-[#B3542F] flex items-center justify-center shrink-0 shadow-sm">
             <Accessibility className="w-6 h-6" />
           </div>
           <div className="space-y-1">
-            <h3 className="text-base font-bold text-[#123047]">
+            <h3 className="text-base font-bold text-[#2B1B2E]">
               {language === 'ar' ? 'أصحاب الهمم وتسهيلات الوصول الشامل' : 'People of Determination & Accessibility'}
             </h3>
             <p className="text-xs text-slate-600 max-w-xl leading-relaxed">
@@ -183,7 +183,7 @@ export const PatientResources: React.FC<PatientResourcesProps> = ({ onNavigateBo
 
         <button
           onClick={onNavigateBooking}
-          className="py-3 px-6 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-xs font-semibold whitespace-nowrap transition-colors shrink-0 shadow-sm"
+          className="py-3 px-6 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs font-semibold whitespace-nowrap transition-colors shrink-0 shadow-sm"
         >
           {language === 'ar' ? 'حجز موعد طبي' : 'Schedule Appointment'}
         </button>

@@ -164,10 +164,10 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
       
       {/* Page Header */}
       <div className="space-y-2">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'الكوادر الطبية المعتمدة' : 'Clinical Faculty Directory'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'دليل الأطباء والاستشاريين' : 'Find Your Medical Specialist'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-2xl">
@@ -201,7 +201,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t('filter_search_placeholder')}
-              className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#159A91] focus:ring-1 focus:ring-[#159A91] transition-colors"
+              className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#B3542F] focus:ring-1 focus:ring-[#B3542F] transition-colors"
             />
             {searchQuery && (
               <button
@@ -215,12 +215,12 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
 
           <button
             onClick={() => setMobileFilterOpen(!mobileFilterOpen)}
-            className="lg:hidden flex items-center gap-2 py-2.5 px-4 rounded-xl border border-slate-200 text-xs font-semibold text-[#123047] hover:bg-slate-50 transition-colors shrink-0"
+            className="lg:hidden flex items-center gap-2 py-2.5 px-4 rounded-xl border border-slate-200 text-xs font-semibold text-[#2B1B2E] hover:bg-slate-50 transition-colors shrink-0"
           >
-            <SlidersHorizontal className="w-4 h-4 text-[#159A91]" />
+            <SlidersHorizontal className="w-4 h-4 text-[#B3542F]" />
             <span>{t('action_filter')}</span>
             {activeFiltersCount > 0 && (
-              <span className="w-5 h-5 rounded-full bg-[#159A91] text-white text-[10px] flex items-center justify-center font-bold">
+              <span className="w-5 h-5 rounded-full bg-[#B3542F] text-white text-[10px] flex items-center justify-center font-bold">
                 {activeFiltersCount}
               </span>
             )}
@@ -238,7 +238,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
             <select
               value={selectedSpecialty}
               onChange={(e) => setSelectedSpecialty(e.target.value)}
-              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none"
+              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none"
             >
               <option value="">{t('filter_all_specialties')}</option>
               {SPECIALTIES.map((s) => (
@@ -257,7 +257,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
             <select
               value={selectedBranch}
               onChange={(e) => setSelectedBranch(e.target.value)}
-              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none"
+              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none"
             >
               <option value="">{t('filter_all_branches')}</option>
               {BRANCHES.map((b) => (
@@ -276,7 +276,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
             <select
               value={selectedGender}
               onChange={(e) => setSelectedGender(e.target.value as any)}
-              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none"
+              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none"
             >
               <option value="all">{t('filter_gender_all')}</option>
               <option value="female">{t('filter_gender_female')}</option>
@@ -292,7 +292,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
             <select
               value={selectedLanguage}
               onChange={(e) => setSelectedLanguage(e.target.value)}
-              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none"
+              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none"
             >
               <option value="all">{t('filter_language_all')}</option>
               {availableLanguages.map((lang) => (
@@ -311,7 +311,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
             <select
               value={selectedConsultationType}
               onChange={(e) => setSelectedConsultationType(e.target.value)}
-              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none"
+              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none"
             >
               <option value="all">{t('filter_consultation_all')}</option>
               <option value="in-person">{language === 'ar' ? 'استشارة حضورية' : 'In-Person Consultation'}</option>
@@ -328,7 +328,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as any)}
-              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#159A91] focus:outline-none font-medium"
+              className="w-full py-2 px-2.5 rounded-lg border border-slate-200 text-xs bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none font-medium"
             >
               <option value="experience">{t('filter_sort_experience')}</option>
               <option value="name">{t('filter_sort_name')}</option>
@@ -412,7 +412,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
               </button>
               <button
                 onClick={() => setMobileFilterOpen(false)}
-                className="py-2 px-4 rounded-xl bg-[#123047] text-white text-xs font-semibold"
+                className="py-2 px-4 rounded-xl bg-[#2B1B2E] text-white text-xs font-semibold"
               >
                 {language === 'ar' ? 'عرض النتائج' : 'Apply Filters'}
               </button>
@@ -433,7 +433,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
               </span>
               <button
                 onClick={handleResetFilters}
-                className="text-[#159A91] hover:underline font-semibold"
+                className="text-[#B3542F] hover:underline font-semibold"
               >
                 {t('action_clear_filters')}
               </button>
@@ -464,7 +464,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
                       referrerPolicy="no-referrer"
                     />
                     <div className="absolute top-3 ltr:left-3 rtl:right-3 flex flex-wrap gap-1.5">
-                      <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#123047]/90 text-white shadow-sm">
+                      <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#2B1B2E]/90 text-white shadow-sm">
                         {doc.specialtyName[language]}
                       </span>
                     </div>
@@ -472,7 +472,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
 
                   <div className="p-5 space-y-2.5">
                     <div>
-                      <h3 className="text-lg font-bold text-[#123047] leading-snug">
+                      <h3 className="text-lg font-bold text-[#2B1B2E] leading-snug">
                         {doc.name[language]}
                       </h3>
                       <p className="text-xs text-slate-500 font-medium">
@@ -480,7 +480,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
                       </p>
                     </div>
 
-                    <div className="text-xs font-semibold text-[#159A91]">
+                    <div className="text-xs font-semibold text-[#B3542F]">
                       {doc.qualifications[language]}
                     </div>
 
@@ -515,7 +515,7 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
                 <div className="p-5 pt-0 space-y-2">
                   <button
                     onClick={() => onSelectDoctor(doc)}
-                    className="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#123047] text-xs font-semibold transition-colors"
+                    className="w-full py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#2B1B2E] text-xs font-semibold transition-colors"
                   >
                     {t('action_view_profile')}
                   </button>
@@ -539,13 +539,13 @@ export const Doctors: React.FC<DoctorsPageProps> = ({
           <div className="w-12 h-12 rounded-full bg-slate-100 text-slate-400 mx-auto flex items-center justify-center">
             <Search className="w-6 h-6" />
           </div>
-          <h3 className="text-lg font-bold text-[#123047]">{t('filter_empty_title')}</h3>
+          <h3 className="text-lg font-bold text-[#2B1B2E]">{t('filter_empty_title')}</h3>
           <p className="text-xs sm:text-sm text-slate-500 max-w-md mx-auto">
             {t('filter_empty_desc')}
           </p>
           <button
             onClick={handleResetFilters}
-            className="py-2 px-5 rounded-xl bg-[#159A91] hover:bg-emerald-600 text-white text-xs font-semibold transition-colors"
+            className="py-2 px-5 rounded-xl bg-[#B3542F] hover:bg-emerald-600 text-white text-xs font-semibold transition-colors"
           >
             {t('action_clear_filters')}
           </button>

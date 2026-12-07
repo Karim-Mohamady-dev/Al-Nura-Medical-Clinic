@@ -17,7 +17,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   };
 
   return (
-    <footer className="bg-[#123047] text-white pt-16 pb-24 md:pb-12 border-t border-white/10">
+    <footer className="bg-[#2B1B2E] text-white pt-16 pb-24 md:pb-12 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         
         {/* Top Grid */}
@@ -26,14 +26,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           {/* Brand Col */}
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#159A91] to-emerald-400 flex items-center justify-center text-white font-extrabold text-lg shadow-sm">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#B3542F] to-emerald-400 flex items-center justify-center text-white font-extrabold text-lg shadow-sm">
                 N
               </div>
               <div>
                 <span className="text-xl font-bold tracking-tight block">
                   {language === 'ar' ? 'عيادة النورة الطبية' : 'Al Nura Medical Clinic'}
                 </span>
-                <span className="text-xs text-[#159A91] block font-medium">
+                <span className="text-xs text-[#B3542F] block font-medium">
                   {SITE_CONFIG.tagline[language]}
                 </span>
               </div>
@@ -46,7 +46,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             {/* Direct Contact Points */}
             <div className="pt-2 space-y-2 text-xs text-white/80">
               <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#159A91] shrink-0" />
+                <Phone className="w-4 h-4 text-[#B3542F] shrink-0" />
                 <a href="tel:+97148002568" className="hover:text-white transition-colors">
                   {SITE_CONFIG.phoneDisplay}
                 </a>
@@ -63,7 +63,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-[#159A91] shrink-0" />
+                <Mail className="w-4 h-4 text-[#B3542F] shrink-0" />
                 <a href={`mailto:${SITE_CONFIG.email}`} className="hover:text-white transition-colors">
                   {SITE_CONFIG.email}
                 </a>
@@ -91,32 +91,32 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </h4>
             <ul className="space-y-2 text-xs text-white/70">
               <li>
-                <button onClick={() => handleLink('doctors')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('doctors')} className="hover:text-[#B3542F] transition-colors">
                   {t('nav_doctors')}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('specialties')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('specialties')} className="hover:text-[#B3542F] transition-colors">
                   {t('nav_specialties')}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('services')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('services')} className="hover:text-[#B3542F] transition-colors">
                   {t('nav_services')}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('branches')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('branches')} className="hover:text-[#B3542F] transition-colors">
                   {t('nav_branches')}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('insurance')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('insurance')} className="hover:text-[#B3542F] transition-colors">
                   {t('nav_insurance')}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('booking')} className="hover:text-[#159A91] transition-colors font-semibold text-white">
+                <button onClick={() => handleLink('booking')} className="hover:text-[#B3542F] transition-colors font-semibold text-white">
                   {t('nav_book_appointment')}
                 </button>
               </li>
@@ -130,32 +130,32 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </h4>
             <ul className="space-y-2 text-xs text-white/70">
               <li>
-                <button onClick={() => handleLink('specialties')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('specialties')} className="hover:text-[#B3542F] transition-colors">
                   {language === 'ar' ? 'أمراض القلب والشرايين' : 'Cardiovascular Health'}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('specialties')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('specialties')} className="hover:text-[#B3542F] transition-colors">
                   {language === 'ar' ? 'الجلدية والطب التجميلي' : 'Dermatology & Aesthetics'}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('specialties')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('specialties')} className="hover:text-[#B3542F] transition-colors">
                   {language === 'ar' ? 'تقويم الأسنان الرقمي' : 'Digital Orthodontics'}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('specialties')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('specialties')} className="hover:text-[#B3542F] transition-colors">
                   {language === 'ar' ? 'النساء والولادة وطب الأجنة' : 'Obstetrics & Gynecology'}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('specialties')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('specialties')} className="hover:text-[#B3542F] transition-colors">
                   {language === 'ar' ? 'جراحة العظام والطب الرياضي' : 'Orthopedics & Sports Medicine'}
                 </button>
               </li>
               <li>
-                <button onClick={() => handleLink('specialties')} className="hover:text-[#159A91] transition-colors">
+                <button onClick={() => handleLink('specialties')} className="hover:text-[#B3542F] transition-colors">
                   {language === 'ar' ? 'الفحوصات التنفيذية الشاملة' : 'Executive Health Screenings'}
                 </button>
               </li>
@@ -171,17 +171,17 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <div>
                 <strong className="text-white block font-semibold">Downtown Dubai Flagship</strong>
                 <span className="text-[11px] block text-white/60">Boulevard Plaza Tower 1 · Valet P1</span>
-                <span className="text-[11px] block text-[#159A91]">Mon–Sat: 08:00 – 21:00</span>
+                <span className="text-[11px] block text-[#B3542F]">Mon–Sat: 08:00 – 21:00</span>
               </div>
               <div>
                 <strong className="text-white block font-semibold">Dubai Marina Wellness</strong>
                 <span className="text-[11px] block text-white/60">Marina Promenade Tower · Walk</span>
-                <span className="text-[11px] block text-[#159A91]">Daily: 08:30 – 20:30</span>
+                <span className="text-[11px] block text-[#B3542F]">Daily: 08:30 – 20:30</span>
               </div>
               <div>
                 <strong className="text-white block font-semibold">Abu Dhabi Al Maryah</strong>
                 <span className="text-[11px] block text-white/60">Al Sila Tower, ADGM Square</span>
-                <span className="text-[11px] block text-[#159A91]">Mon–Sat: 08:00 – 20:00</span>
+                <span className="text-[11px] block text-[#B3542F]">Mon–Sat: 08:00 – 20:00</span>
               </div>
             </div>
           </div>

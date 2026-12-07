@@ -51,8 +51,8 @@ export const ArticleDetailModal: React.FC<ArticleDetailModalProps> = ({
         </button>
 
         {/* Header */}
-        <div className="p-6 sm:p-8 bg-[#123047] text-white rounded-t-2xl">
-          <div className="flex items-center gap-3 text-xs text-[#159A91] mb-2 font-semibold">
+        <div className="p-6 sm:p-8 bg-[#2B1B2E] text-white rounded-t-2xl">
+          <div className="flex items-center gap-3 text-xs text-[#B3542F] mb-2 font-semibold">
             <span>{article.category[language]}</span>
             <span>·</span>
             <span className="flex items-center gap-1">
@@ -64,7 +64,7 @@ export const ArticleDetailModal: React.FC<ArticleDetailModalProps> = ({
             {article.title[language]}
           </h3>
           <div className="flex items-center gap-2 mt-3 text-xs text-white/70">
-            <User className="w-3.5 h-3.5 text-[#159A91]" />
+            <User className="w-3.5 h-3.5 text-[#B3542F]" />
             <span className="font-medium text-white">{article.authorName[language]}</span>
             <span>({article.authorTitle[language]})</span>
             <span>·</span>
@@ -90,7 +90,7 @@ export const ArticleDetailModal: React.FC<ArticleDetailModalProps> = ({
               {language === 'ar' ? 'الكلمات المفتاحية:' : 'Tags:'}
             </span>
             {article.tags.map((tag, idx) => (
-              <span key={idx} className="text-xs text-[#159A91] bg-[#E8F5F2] px-2.5 py-0.5 rounded-full">
+              <span key={idx} className="text-xs text-[#B3542F] bg-[#F7EEE3] px-2.5 py-0.5 rounded-full">
                 #{tag[language]}
               </span>
             ))}
@@ -111,7 +111,7 @@ export const ArticleDetailModal: React.FC<ArticleDetailModalProps> = ({
                 onBookConsultation(article);
                 onClose();
               }}
-              className="px-4 py-2 rounded-lg bg-[#123047] hover:bg-[#159A91] text-white text-xs font-semibold whitespace-nowrap transition-colors"
+              className="px-4 py-2 rounded-lg bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs font-semibold whitespace-nowrap transition-colors"
             >
               {language === 'ar' ? 'طلب موعد طبي' : 'Book Consultation'}
             </button>

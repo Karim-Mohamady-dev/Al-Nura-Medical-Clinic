@@ -183,6 +183,6 @@ export const INSURANCE_PROVIDERS: InsuranceProvider[] = [
     requiresPreAuth: true,
     branchesCovered: ['downtown-dubai', 'dubai-marina'],
     logoText: 'SAICO',
-    accentColor: '#123047',
+    accentColor: '#2B1B2E',
   },
 ];

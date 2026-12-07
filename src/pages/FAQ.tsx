@@ -38,10 +38,10 @@ export const FAQ: React.FC = () => {
       
       {/* Header */}
       <div className="space-y-2 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'مركز المساعدة والاستفسارات' : 'Support Center'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'الأسئلة الشائعة والأجوبة الطبية' : 'Frequently Asked Questions'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto">
@@ -59,7 +59,7 @@ export const FAQ: React.FC = () => {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder={language === 'ar' ? 'ابحث في الأسئلة الشائعة...' : 'Search questions...'}
-          className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#159A91]"
+          className="w-full ltr:pl-10 rtl:pr-10 pr-4 rtl:pl-4 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#B3542F]"
         />
       </div>
 
@@ -71,7 +71,7 @@ export const FAQ: React.FC = () => {
             onClick={() => setActiveCategory(cat.id)}
             className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
               activeCategory === cat.id
-                ? 'bg-white text-[#123047] shadow-sm'
+                ? 'bg-white text-[#2B1B2E] shadow-sm'
                 : 'text-slate-600 hover:text-slate-900'
             }`}
           >
@@ -91,13 +91,13 @@ export const FAQ: React.FC = () => {
             >
               <button
                 onClick={() => setOpenFaqId(isOpen ? null : faq.id)}
-                className="w-full text-left rtl:text-right p-5 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#123047] hover:bg-slate-50 transition-colors"
+                className="w-full text-left rtl:text-right p-5 flex items-center justify-between gap-4 font-bold text-xs sm:text-sm text-[#2B1B2E] hover:bg-slate-50 transition-colors"
                 aria-expanded={isOpen}
               >
                 <span>{faq.question[language]}</span>
                 <ChevronDown
                   className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${
-                    isOpen ? 'rotate-180 text-[#159A91]' : ''
+                    isOpen ? 'rotate-180 text-[#B3542F]' : ''
                   }`}
                 />
               </button>
@@ -112,9 +112,9 @@ export const FAQ: React.FC = () => {
       </div>
 
       {/* WhatsApp Help CTA */}
-      <div className="p-6 rounded-2xl bg-[#E8F5F2] border border-[#159A91]/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div className="p-6 rounded-2xl bg-[#F7EEE3] border border-[#B3542F]/20 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <h3 className="font-bold text-sm text-[#123047]">
+          <h3 className="font-bold text-sm text-[#2B1B2E]">
             {language === 'ar' ? 'هل لديك سؤال غير مدرج هنا؟' : 'Still have questions?'}
           </h3>
           <p className="text-xs text-slate-600 mt-0.5">

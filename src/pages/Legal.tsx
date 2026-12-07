@@ -27,10 +27,10 @@ export const Legal: React.FC<LegalProps> = ({ initialTab = 'privacy' }) => {
       
       {/* Header */}
       <div className="space-y-2">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'السياسات والشروط القانونية' : 'Legal & Governance'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'السياسات القانونية وإخلاء المسؤولية' : 'Clinic Policies & Legal Notices'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500">
@@ -48,7 +48,7 @@ export const Legal: React.FC<LegalProps> = ({ initialTab = 'privacy' }) => {
             onClick={() => setActiveTab(tab.id)}
             className={`py-2 px-4 rounded-xl text-xs font-bold transition-all ${
               activeTab === tab.id
-                ? 'bg-[#123047] text-white shadow-sm'
+                ? 'bg-[#2B1B2E] text-white shadow-sm'
                 : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
             }`}
           >
@@ -63,9 +63,9 @@ export const Legal: React.FC<LegalProps> = ({ initialTab = 'privacy' }) => {
         {/* Privacy Policy */}
         {activeTab === 'privacy' && (
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-[#159A91]">
+            <div className="flex items-center gap-2 text-[#B3542F]">
               <Lock className="w-5 h-5" />
-              <h2 className="text-lg font-bold text-[#123047]">
+              <h2 className="text-lg font-bold text-[#2B1B2E]">
                 {language === 'ar' ? 'إشعار الخصوصية وحماية بيانات المرضى' : 'Patient Privacy & Data Protection Notice'}
               </h2>
             </div>
@@ -74,8 +74,8 @@ export const Legal: React.FC<LegalProps> = ({ initialTab = 'privacy' }) => {
                 ? 'تلتزم عيادة النورة الطبية بأعلى معايير حماية البيانات وسرية المعلومات الصحية المعمول بها في دولة الإمارات العربية المتحدة ووفقاً للوائح هيئة الصحة بدبي ودائرة الصحة بأبوظبي.'
                 : 'Al Nura Medical Clinic is committed to upholding the highest standards of medical data confidentiality in compliance with UAE federal healthcare governance and local health authority mandates.'}
             </p>
-            <div className="p-4 rounded-2xl bg-[#E8F5F2] border border-[#159A91]/20 space-y-1 font-medium text-slate-800">
-              <strong className="block text-[#123047]">
+            <div className="p-4 rounded-2xl bg-[#F7EEE3] border border-[#B3542F]/20 space-y-1 font-medium text-slate-800">
+              <strong className="block text-[#2B1B2E]">
                 {language === 'ar' ? 'المعمارية التقنية الخالية من تخزين البيانات:' : 'Frontend Zero-Persistence Protocol:'}
               </strong>
               <p className="text-xs text-slate-600">
@@ -90,9 +90,9 @@ export const Legal: React.FC<LegalProps> = ({ initialTab = 'privacy' }) => {
         {/* Terms of Use */}
         {activeTab === 'terms' && (
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-[#123047]">
-              <FileText className="w-5 h-5 text-[#159A91]" />
-              <h2 className="text-lg font-bold text-[#123047]">
+            <div className="flex items-center gap-2 text-[#2B1B2E]">
+              <FileText className="w-5 h-5 text-[#B3542F]" />
+              <h2 className="text-lg font-bold text-[#2B1B2E]">
                 {language === 'ar' ? 'شروط وأحكام استخدام الموقع' : 'Terms & Conditions of Portal Use'}
               </h2>
             </div>
@@ -121,7 +121,7 @@ export const Legal: React.FC<LegalProps> = ({ initialTab = 'privacy' }) => {
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-amber-600">
               <AlertTriangle className="w-5 h-5" />
-              <h2 className="text-lg font-bold text-[#123047]">
+              <h2 className="text-lg font-bold text-[#2B1B2E]">
                 {language === 'ar' ? 'إخلاء المسؤولية الطبية' : 'Medical Disclaimer'}
               </h2>
             </div>
@@ -144,9 +144,9 @@ export const Legal: React.FC<LegalProps> = ({ initialTab = 'privacy' }) => {
         {/* Cancellation Policy */}
         {activeTab === 'cancellation' && (
           <div className="space-y-4">
-            <div className="flex items-center gap-2 text-[#159A91]">
+            <div className="flex items-center gap-2 text-[#B3542F]">
               <CalendarX className="w-5 h-5" />
-              <h2 className="text-lg font-bold text-[#123047]">
+              <h2 className="text-lg font-bold text-[#2B1B2E]">
                 {language === 'ar' ? 'سياسة تأكيد وإلغاء المواعيد' : 'Appointment Scheduling & Cancellation Policy'}
               </h2>
             </div>

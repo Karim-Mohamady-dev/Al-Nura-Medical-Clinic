@@ -32,10 +32,10 @@ export const Branches: React.FC<BranchesPageProps> = ({
       
       {/* Header */}
       <div className="space-y-2">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'مواقعنا في دولة الإمارات' : 'UAE Center Network'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {language === 'ar' ? 'فروع العيادة ومواعيد العمل' : 'Branch Locations & Schedules'}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500 max-w-2xl">
@@ -62,7 +62,7 @@ export const Branches: React.FC<BranchesPageProps> = ({
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent lg:hidden" />
               <div className="absolute top-4 ltr:left-4 rtl:right-4 flex flex-wrap gap-2">
-                <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#123047] text-white shadow-sm">
+                <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#2B1B2E] text-white shadow-sm">
                   {branch.emirate[language]}
                 </span>
               </div>
@@ -78,7 +78,7 @@ export const Branches: React.FC<BranchesPageProps> = ({
                 {/* Header & Status */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <div>
-                    <h3 className="text-xl font-bold text-[#123047]">
+                    <h3 className="text-xl font-bold text-[#2B1B2E]">
                       {branch.name[language]}
                     </h3>
                     <p className="text-xs text-slate-500 mt-0.5">
@@ -93,12 +93,12 @@ export const Branches: React.FC<BranchesPageProps> = ({
                 {/* Address & Contacts */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs bg-slate-50 p-3.5 rounded-xl border border-slate-100">
                   <div className="flex items-start gap-2 text-slate-700">
-                    <MapPin className="w-4 h-4 text-[#159A91] shrink-0 mt-0.5" />
+                    <MapPin className="w-4 h-4 text-[#B3542F] shrink-0 mt-0.5" />
                     <span className="leading-snug">{branch.fullAddress[language]}</span>
                   </div>
                   <div className="flex items-center gap-2 text-slate-700">
-                    <Phone className="w-4 h-4 text-[#159A91] shrink-0" />
-                    <a href={`tel:${branch.phone}`} className="font-semibold text-[#123047] hover:underline">
+                    <Phone className="w-4 h-4 text-[#B3542F] shrink-0" />
+                    <a href={`tel:${branch.phone}`} className="font-semibold text-[#2B1B2E] hover:underline">
                       {branch.phoneDisplay}
                     </a>
                   </div>
@@ -107,7 +107,7 @@ export const Branches: React.FC<BranchesPageProps> = ({
                 {/* Weekly Operating Hours Compact Table */}
                 <div>
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2 flex items-center gap-1.5">
-                    <Clock className="w-3.5 h-3.5 text-[#159A91]" />
+                    <Clock className="w-3.5 h-3.5 text-[#B3542F]" />
                     <span>{language === 'ar' ? 'ساعات العمل الأسبوعية (بتوقيت دولة الإمارات)' : 'Weekly Schedule (UAE Time)'}</span>
                   </h4>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
@@ -137,11 +137,11 @@ export const Branches: React.FC<BranchesPageProps> = ({
                 {/* Parking & Accessibility */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-600">
                   <div className="flex items-start gap-2">
-                    <Car className="w-4 h-4 text-[#159A91] shrink-0 mt-0.5" />
+                    <Car className="w-4 h-4 text-[#B3542F] shrink-0 mt-0.5" />
                     <span className="text-[11px]">{branch.parkingInfo[language]}</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <Accessibility className="w-4 h-4 text-[#159A91] shrink-0 mt-0.5" />
+                    <Accessibility className="w-4 h-4 text-[#B3542F] shrink-0 mt-0.5" />
                     <span className="text-[11px]">{branch.accessibilityInfo[language]}</span>
                   </div>
                 </div>
@@ -152,9 +152,9 @@ export const Branches: React.FC<BranchesPageProps> = ({
               <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center gap-3">
                 <button
                   onClick={() => onBookAtBranch(branch.id)}
-                  className="py-2.5 px-4 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-xs font-semibold flex items-center gap-1.5 transition-colors"
+                  className="py-2.5 px-4 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs font-semibold flex items-center gap-1.5 transition-colors"
                 >
-                  <Calendar className="w-4 h-4 text-[#159A91]" />
+                  <Calendar className="w-4 h-4 text-[#B3542F]" />
                   <span>{language === 'ar' ? 'حجز موعد في هذا الفرع' : 'Book at Branch'}</span>
                 </button>
 
@@ -164,7 +164,7 @@ export const Branches: React.FC<BranchesPageProps> = ({
                   rel="noopener noreferrer"
                   className="py-2.5 px-4 rounded-xl border border-slate-200 hover:border-slate-300 text-slate-700 text-xs font-semibold flex items-center gap-1.5 transition-colors"
                 >
-                  <Navigation className="w-3.5 h-3.5 text-[#159A91]" />
+                  <Navigation className="w-3.5 h-3.5 text-[#B3542F]" />
                   <span>{language === 'ar' ? 'خرائط جوجل' : 'Directions'}</span>
                 </a>
 

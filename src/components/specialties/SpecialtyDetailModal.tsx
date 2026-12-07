@@ -54,8 +54,8 @@ export const SpecialtyDetailModal: React.FC<SpecialtyDetailModalProps> = ({
         </button>
 
         {/* Header */}
-        <div className="p-6 sm:p-8 bg-[#123047] text-white rounded-t-2xl">
-          <span className="text-xs font-semibold uppercase tracking-wider text-[#159A91]">
+        <div className="p-6 sm:p-8 bg-[#2B1B2E] text-white rounded-t-2xl">
+          <span className="text-xs font-semibold uppercase tracking-wider text-[#B3542F]">
             {language === 'ar' ? 'التخصص الطبي' : 'Clinical Specialty'}
           </span>
           <h3 className="text-2xl font-bold tracking-tight text-white mt-1">
@@ -77,7 +77,7 @@ export const SpecialtyDetailModal: React.FC<SpecialtyDetailModalProps> = ({
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {specialty.services.map((srv, idx) => (
                 <div key={idx} className="flex items-center gap-2 text-xs text-slate-700 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-                  <CheckCircle className="w-3.5 h-3.5 text-[#159A91] shrink-0" />
+                  <CheckCircle className="w-3.5 h-3.5 text-[#B3542F] shrink-0" />
                   <span>{srv[language]}</span>
                 </div>
               ))}
@@ -93,7 +93,7 @@ export const SpecialtyDetailModal: React.FC<SpecialtyDetailModalProps> = ({
               {specialty.conditions.map((cond, idx) => (
                 <span
                   key={idx}
-                  className="px-2.5 py-1 rounded-md text-xs font-medium bg-[#E8F5F2] text-[#123047]"
+                  className="px-2.5 py-1 rounded-md text-xs font-medium bg-[#F7EEE3] text-[#2B1B2E]"
                 >
                   {cond[language]}
                 </span>
@@ -117,11 +117,11 @@ export const SpecialtyDetailModal: React.FC<SpecialtyDetailModalProps> = ({
                         className="w-10 h-10 rounded-full object-cover border border-slate-200"
                       />
                       <div>
-                        <div className="text-xs font-bold text-[#123047]">{doc.name[language]}</div>
+                        <div className="text-xs font-bold text-[#2B1B2E]">{doc.name[language]}</div>
                         <div className="text-[11px] text-slate-500">{doc.qualifications[language]}</div>
                       </div>
                     </div>
-                    <span className="text-[11px] font-semibold text-[#159A91]">
+                    <span className="text-[11px] font-semibold text-[#B3542F]">
                       {doc.experienceYears} {language === 'ar' ? 'سنة خبرة' : 'yrs exp'}
                     </span>
                   </div>
@@ -134,7 +134,7 @@ export const SpecialtyDetailModal: React.FC<SpecialtyDetailModalProps> = ({
           {specialty.faqs.length > 0 && (
             <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-                <HelpCircle className="w-3.5 h-3.5 text-[#159A91]" />
+                <HelpCircle className="w-3.5 h-3.5 text-[#B3542F]" />
                 <span>{language === 'ar' ? 'سؤال شائع عن التخصص' : 'Specialty FAQ'}</span>
               </h4>
               {specialty.faqs.map((faq, idx) => (
@@ -153,9 +153,9 @@ export const SpecialtyDetailModal: React.FC<SpecialtyDetailModalProps> = ({
                 onBookSpecialty(specialty.id, specialty);
                 onClose();
               }}
-              className="flex-1 py-3 px-4 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
+              className="flex-1 py-3 px-4 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
             >
-              <Calendar className="w-4 h-4 text-[#159A91]" />
+              <Calendar className="w-4 h-4 text-[#B3542F]" />
               <span>{language === 'ar' ? 'حجز موعد في هذا التخصص' : 'Book Specialty Appointment'}</span>
             </button>
 

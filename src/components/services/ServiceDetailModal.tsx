@@ -54,8 +54,8 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
         </button>
 
         {/* Header */}
-        <div className="p-6 sm:p-8 bg-[#123047] text-white rounded-t-2xl">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#159A91]">
+        <div className="p-6 sm:p-8 bg-[#2B1B2E] text-white rounded-t-2xl">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#B3542F]">
             <Clock className="w-3.5 h-3.5" />
             <span>{service.durationMinutes} {language === 'ar' ? 'دقيقة (المدة التقريبية)' : 'Mins Estimated Duration'}</span>
           </div>
@@ -78,7 +78,7 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
             <div className="space-y-2">
               {service.benefits.map((benefit, idx) => (
                 <div key={idx} className="flex items-start gap-2.5 text-xs text-slate-700 bg-slate-50 p-2.5 rounded-lg border border-slate-100">
-                  <CheckCircle2 className="w-4 h-4 text-[#159A91] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-[#B3542F] shrink-0 mt-0.5" />
                   <span>{benefit[language]}</span>
                 </div>
               ))}
@@ -109,14 +109,14 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
           {/* Branch Availability */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2 flex items-center gap-1.5">
-              <Building2 className="w-3.5 h-3.5 text-[#159A91]" />
+              <Building2 className="w-3.5 h-3.5 text-[#B3542F]" />
               <span>{language === 'ar' ? 'الفروع التي تتوفر بها هذه الخدمة' : 'Available Branch Locations'}</span>
             </h4>
             <div className="flex flex-wrap gap-2 text-xs">
               {serviceBranches.map((b) => (
                 <span
                   key={b.id}
-                  className="px-3 py-1.5 rounded-lg font-semibold bg-[#E8F5F2] text-[#123047]"
+                  className="px-3 py-1.5 rounded-lg font-semibold bg-[#F7EEE3] text-[#2B1B2E]"
                 >
                   {b.name[language]}
                 </span>
@@ -131,9 +131,9 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
                 onBookService(service.id, service.specialtyId, service);
                 onClose();
               }}
-              className="flex-1 py-3 px-4 rounded-xl bg-[#123047] hover:bg-[#159A91] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
+              className="flex-1 py-3 px-4 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors"
             >
-              <Calendar className="w-4 h-4 text-[#159A91]" />
+              <Calendar className="w-4 h-4 text-[#B3542F]" />
               <span>{language === 'ar' ? 'حجز موعد لهذه الخدمة' : 'Book This Service'}</span>
             </button>
 

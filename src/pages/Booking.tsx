@@ -229,10 +229,10 @@ export const Booking: React.FC<BookingPageProps> = ({
       {/* Title & Guidelines Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="space-y-1 text-center sm:text-left rtl:sm:text-right">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+          <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
             {language === 'ar' ? 'خدمة المواعيد الفورية' : 'Instant Appointment Scheduling'}
           </span>
-          <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+          <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
             {t('booking_page_title')}
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 max-w-2xl">
@@ -252,9 +252,9 @@ export const Booking: React.FC<BookingPageProps> = ({
       </div>
 
       {/* Transparent Disclaimer Box */}
-      <div className="p-4 rounded-2xl bg-[#E8F5F2] border border-[#159A91]/30 flex items-start gap-3">
-        <ShieldCheck className="w-5 h-5 text-[#159A91] shrink-0 mt-0.5" />
-        <div className="text-xs text-[#123047] space-y-1">
+      <div className="p-4 rounded-2xl bg-[#F7EEE3] border border-[#B3542F]/30 flex items-start gap-3">
+        <ShieldCheck className="w-5 h-5 text-[#B3542F] shrink-0 mt-0.5" />
+        <div className="text-xs text-[#2B1B2E] space-y-1">
           <strong className="block font-bold">
             {language === 'ar' ? 'الخصوصية وعدم تخزين البيانات الشخصية' : 'Zero-Storage Privacy Assurance'}
           </strong>
@@ -270,7 +270,7 @@ export const Booking: React.FC<BookingPageProps> = ({
         {/* Step 1: Specialty & Doctor */}
         <div className="space-y-4">
           <div className="border-b border-slate-100 pb-2">
-            <h3 className="text-sm font-bold uppercase tracking-wider text-[#123047]">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-[#2B1B2E]">
               {t('booking_step_1')}
             </h3>
           </div>
@@ -294,7 +294,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   if (errors.specialtyId) setErrors({ ...errors, specialtyId: '' });
                 }}
                 className={`w-full p-3 rounded-xl border text-xs sm:text-sm bg-white text-slate-800 focus:outline-none focus:ring-1 ${
-                  errors.specialtyId ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#159A91] focus:ring-[#159A91]'
+                  errors.specialtyId ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#B3542F] focus:ring-[#B3542F]'
                 }`}
               >
                 <option value="">{t('booking_field_specialty_placeholder')}</option>
@@ -324,7 +324,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   setFormData({ ...formData, doctorId: e.target.value });
                   if (errors.doctorId) setErrors({ ...errors, doctorId: '' });
                 }}
-                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white text-slate-800 focus:outline-none focus:border-[#159A91] focus:ring-1 focus:ring-[#159A91]"
+                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white text-slate-800 focus:outline-none focus:border-[#B3542F] focus:ring-1 focus:ring-[#B3542F]"
               >
                 <option value="">
                   {language === 'ar' ? 'أي استشاري متاح في هذا التخصص' : 'Any Available Consultant in Discipline'}
@@ -343,7 +343,7 @@ export const Booking: React.FC<BookingPageProps> = ({
         {/* Step 2: Branch & Preferred Date */}
         <div className="space-y-4">
           <div className="border-b border-slate-100 pb-2">
-            <h3 className="text-sm font-bold uppercase tracking-wider text-[#123047]">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-[#2B1B2E]">
               {t('booking_step_2')}
             </h3>
           </div>
@@ -363,7 +363,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   if (errors.branchId) setErrors({ ...errors, branchId: '' });
                 }}
                 className={`w-full p-3 rounded-xl border text-xs sm:text-sm bg-white text-slate-800 focus:outline-none focus:ring-1 ${
-                  errors.branchId ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#159A91] focus:ring-[#159A91]'
+                  errors.branchId ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#B3542F] focus:ring-[#B3542F]'
                 }`}
               >
                 <option value="">{t('booking_field_branch_placeholder')}</option>
@@ -396,7 +396,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   if (errors.preferredDate) setErrors({ ...errors, preferredDate: '' });
                 }}
                 className={`w-full p-3 rounded-xl border text-xs sm:text-sm bg-white text-slate-800 focus:outline-none focus:ring-1 ${
-                  errors.preferredDate ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#159A91] focus:ring-[#159A91]'
+                  errors.preferredDate ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#B3542F] focus:ring-[#B3542F]'
                 }`}
               />
               {errors.preferredDate && (
@@ -419,7 +419,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   setFormData({ ...formData, preferredTime: e.target.value });
                   if (errors.preferredTime) setErrors({ ...errors, preferredTime: '' });
                 }}
-                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white text-slate-800 focus:outline-none focus:border-[#159A91] focus:ring-1 focus:ring-[#159A91]"
+                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white text-slate-800 focus:outline-none focus:border-[#B3542F] focus:ring-1 focus:ring-[#B3542F]"
               >
                 {timeSlots.map((ts) => (
                   <option key={ts.id} value={ts.id}>
@@ -435,7 +435,7 @@ export const Booking: React.FC<BookingPageProps> = ({
         {/* Step 3: Patient Information */}
         <div className="space-y-4">
           <div className="border-b border-slate-100 pb-2">
-            <h3 className="text-sm font-bold uppercase tracking-wider text-[#123047]">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-[#2B1B2E]">
               {t('booking_step_3')}
             </h3>
           </div>
@@ -457,7 +457,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   if (errors.patientName) setErrors({ ...errors, patientName: '' });
                 }}
                 className={`w-full p-3 rounded-xl border text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-1 ${
-                  errors.patientName ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#159A91] focus:ring-[#159A91]'
+                  errors.patientName ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#B3542F] focus:ring-[#B3542F]'
                 }`}
               />
               {errors.patientName && (
@@ -483,7 +483,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   if (errors.phone) setErrors({ ...errors, phone: '' });
                 }}
                 className={`w-full p-3 rounded-xl border text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-1 ${
-                  errors.phone ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#159A91] focus:ring-[#159A91]'
+                  errors.phone ? 'border-rose-400 focus:ring-rose-400' : 'border-slate-200 focus:border-[#B3542F] focus:ring-[#B3542F]'
                 }`}
               />
               {errors.phone && (
@@ -505,7 +505,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                 placeholder="name@example.ae"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#159A91] focus:ring-1 focus:ring-[#159A91]"
+                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#B3542F] focus:ring-1 focus:ring-[#B3542F]"
               />
             </div>
 
@@ -526,7 +526,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                     name="patientStatus"
                     checked={!formData.isExistingPatient}
                     onChange={() => setFormData({ ...formData, isExistingPatient: false })}
-                    className="accent-[#159A91]"
+                    className="accent-[#B3542F]"
                   />
                   <span>{t('booking_patient_new')}</span>
                 </label>
@@ -536,7 +536,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                     name="patientStatus"
                     checked={formData.isExistingPatient}
                     onChange={() => setFormData({ ...formData, isExistingPatient: true })}
-                    className="accent-[#159A91]"
+                    className="accent-[#B3542F]"
                   />
                   <span>{t('booking_patient_existing')}</span>
                 </label>
@@ -552,7 +552,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                 id="booking-appointment-type"
                 value={formData.appointmentType}
                 onChange={(e) => setFormData({ ...formData, appointmentType: e.target.value as any })}
-                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white text-slate-800 focus:border-[#159A91] focus:outline-none"
+                className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm bg-white text-slate-800 focus:border-[#B3542F] focus:outline-none"
               >
                 {appointmentTypes.map((tItem) => (
                   <option key={tItem.id} value={tItem.id}>
@@ -575,7 +575,7 @@ export const Booking: React.FC<BookingPageProps> = ({
               placeholder={t('booking_field_notes_placeholder')}
               value={formData.notes}
               onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-              className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:border-[#159A91] focus:outline-none focus:ring-1 focus:ring-[#159A91]"
+              className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:border-[#B3542F] focus:outline-none focus:ring-1 focus:ring-[#B3542F]"
             />
           </div>
 
@@ -585,12 +585,12 @@ export const Booking: React.FC<BookingPageProps> = ({
         <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-xs text-slate-500 text-center sm:text-left rtl:sm:text-right">
             <span>{language === 'ar' ? 'الوجهة الرسمية للواتساب:' : 'Official WhatsApp Destination:'} </span>
-            <span className="font-bold text-[#123047] font-mono">{WHATSAPP_CONFIG.displayFormatted}</span>
+            <span className="font-bold text-[#2B1B2E] font-mono">{WHATSAPP_CONFIG.displayFormatted}</span>
           </div>
 
           <button
             type="submit"
-            className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-[#123047] hover:bg-[#159A91] active:scale-[0.98] text-white text-sm font-bold shadow-md transition-all flex items-center justify-center gap-2"
+            className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] active:scale-[0.98] text-white text-sm font-bold shadow-md transition-all flex items-center justify-center gap-2"
           >
             <span>{language === 'ar' ? 'مراجعة الطلب وفتح الواتساب' : 'Review & Proceed to WhatsApp'}</span>
             <ArrowRight className="w-4 h-4 rtl:rotate-180" />
@@ -615,7 +615,7 @@ export const Booking: React.FC<BookingPageProps> = ({
             <button
               type="button"
               onClick={handleCloseModal}
-              className="absolute top-5 ltr:right-5 rtl:left-5 text-slate-400 hover:text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-full p-2 transition-colors focus:outline-none focus:ring-2 focus:ring-[#159A91] cursor-pointer"
+              className="absolute top-5 ltr:right-5 rtl:left-5 text-slate-400 hover:text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-full p-2 transition-colors focus:outline-none focus:ring-2 focus:ring-[#B3542F] cursor-pointer"
               aria-label={t('action_close')}
             >
               <X className="w-4 h-4" />
@@ -626,10 +626,10 @@ export const Booking: React.FC<BookingPageProps> = ({
               <>
                 {/* Modal Header */}
                 <div className="space-y-1 pe-8">
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
                     {language === 'ar' ? 'الخطوة الأخيرة' : 'Final Confirmation'}
                   </span>
-                  <h3 className="text-xl font-bold text-[#123047]">
+                  <h3 className="text-xl font-bold text-[#2B1B2E]">
                     {t('booking_summary_title')}
                   </h3>
                   <p className="text-xs text-slate-500">
@@ -667,7 +667,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   </div>
                   <div className="flex justify-between py-1 border-b border-slate-100">
                     <span className="text-slate-400 font-medium">{t('booking_field_date')}:</span>
-                    <span className="font-bold text-[#159A91]">{formData.preferredDate}</span>
+                    <span className="font-bold text-[#B3542F]">{formData.preferredDate}</span>
                   </div>
                   <div className="flex justify-between py-1 border-b border-slate-100">
                     <span className="text-slate-400 font-medium">{t('booking_field_time')}:</span>
@@ -733,7 +733,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   <span className="text-xs font-bold uppercase tracking-wider text-emerald-600">
                     {language === 'ar' ? 'طلب جاهز في واتساب' : 'Request Ready in WhatsApp'}
                   </span>
-                  <h3 className="text-xl sm:text-2xl font-extrabold text-[#123047]">
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-[#2B1B2E]">
                     {t('booking_completion_title')}
                   </h3>
                 </div>
@@ -769,7 +769,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   </div>
                   <div className="flex justify-between py-1">
                     <span className="text-slate-400 font-medium">{t('booking_field_date')}:</span>
-                    <span className="font-bold text-[#159A91]">
+                    <span className="font-bold text-[#B3542F]">
                       {formData.preferredDate} ({timeSlots.find((s) => s.id === formData.preferredTime)?.[language === 'ar' ? 'labelAr' : 'labelEn']})
                     </span>
                   </div>
@@ -791,7 +791,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                       href={generatedWhatsAppUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[11px] text-[#159A91] hover:underline flex items-center gap-1 font-semibold mt-1"
+                      className="text-[11px] text-[#B3542F] hover:underline flex items-center gap-1 font-semibold mt-1"
                     >
                       <span>{t('booking_whatsapp_fallback')}</span>
                       <ExternalLink className="w-3 h-3" />
@@ -804,7 +804,7 @@ export const Booking: React.FC<BookingPageProps> = ({
                   <button
                     type="button"
                     onClick={handleCloseModal}
-                    className="w-full py-3.5 px-6 rounded-xl bg-[#123047] hover:bg-[#159A91] active:scale-[0.98] text-white text-sm font-bold shadow-lg shadow-slate-900/10 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full py-3.5 px-6 rounded-xl bg-[#2B1B2E] hover:bg-[#B3542F] active:scale-[0.98] text-white text-sm font-bold shadow-lg shadow-slate-900/10 transition-all flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <CheckCircle2 className="w-4 h-4" />
                     <span>{t('action_done_close')}</span>

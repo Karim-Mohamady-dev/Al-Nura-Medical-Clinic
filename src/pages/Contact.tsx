@@ -85,10 +85,10 @@ export const Contact: React.FC = () => {
       
       {/* Header */}
       <div className="space-y-2 text-center max-w-2xl mx-auto">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#159A91]">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#B3542F]">
           {language === 'ar' ? 'خدمة رعاية المراجعين' : 'Patient Relations & Support'}
         </span>
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#123047] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-[#2B1B2E] tracking-tight">
           {t('contact_page_title')}
         </h1>
         <p className="text-xs sm:text-sm text-slate-500">
@@ -101,9 +101,9 @@ export const Contact: React.FC = () => {
         {/* Left Column: Direct Contact Details & Info */}
         <div className="lg:col-span-5 space-y-6">
           
-          <div className="bg-[#123047] text-white rounded-3xl p-6 sm:p-8 space-y-6 shadow-md">
+          <div className="bg-[#2B1B2E] text-white rounded-3xl p-6 sm:p-8 space-y-6 shadow-md">
             <div>
-              <span className="text-xs font-semibold text-[#159A91] uppercase tracking-wider">
+              <span className="text-xs font-semibold text-[#B3542F] uppercase tracking-wider">
                 {language === 'ar' ? 'التواصل المباشر' : 'Immediate Assistance'}
               </span>
               <h3 className="text-xl font-bold text-white mt-1">
@@ -114,7 +114,7 @@ export const Contact: React.FC = () => {
             <div className="space-y-4 text-xs">
               <div className="flex items-start gap-3">
                 <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center shrink-0">
-                  <Phone className="w-4 h-4 text-[#159A91]" />
+                  <Phone className="w-4 h-4 text-[#B3542F]" />
                 </div>
                 <div>
                   <strong className="block text-white font-semibold">
@@ -145,7 +145,7 @@ export const Contact: React.FC = () => {
 
               <div className="flex items-start gap-3">
                 <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center shrink-0">
-                  <Mail className="w-4 h-4 text-[#159A91]" />
+                  <Mail className="w-4 h-4 text-[#B3542F]" />
                 </div>
                 <div>
                   <strong className="block text-white font-semibold">
@@ -159,7 +159,7 @@ export const Contact: React.FC = () => {
 
               <div className="flex items-start gap-3">
                 <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center shrink-0">
-                  <Clock className="w-4 h-4 text-[#159A91]" />
+                  <Clock className="w-4 h-4 text-[#B3542F]" />
                 </div>
                 <div>
                   <strong className="block text-white font-semibold">
@@ -192,7 +192,7 @@ export const Contact: React.FC = () => {
         <div className="lg:col-span-7 bg-white rounded-3xl border border-slate-200/90 shadow-sm p-6 sm:p-10 space-y-6">
           
           <div>
-            <h3 className="text-lg font-bold text-[#123047]">
+            <h3 className="text-lg font-bold text-[#2B1B2E]">
               {language === 'ar' ? 'نموذج إرسال الاستفسار عبر الواتساب' : 'Submit Structured WhatsApp Inquiry'}
             </h3>
             <p className="text-xs text-slate-500 mt-1">
@@ -210,7 +210,7 @@ export const Contact: React.FC = () => {
               <select
                 value={formData.inquiryType}
                 onChange={(e) => setFormData({ ...formData, inquiryType: e.target.value as any })}
-                className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-800 text-xs sm:text-sm focus:border-[#159A91] focus:outline-none"
+                className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-800 text-xs sm:text-sm focus:border-[#B3542F] focus:outline-none"
               >
                 {inquiryTypes.map((it) => (
                   <option key={it.id} value={it.id}>
@@ -235,7 +235,7 @@ export const Contact: React.FC = () => {
                     if (errors.name) setErrors({ ...errors, name: '' });
                   }}
                   className={`w-full p-3 rounded-xl border text-xs sm:text-sm ${
-                    errors.name ? 'border-rose-400' : 'border-slate-200 focus:border-[#159A91]'
+                    errors.name ? 'border-rose-400' : 'border-slate-200 focus:border-[#B3542F]'
                   } focus:outline-none`}
                 />
                 {errors.name && (
@@ -257,7 +257,7 @@ export const Contact: React.FC = () => {
                     if (errors.phone) setErrors({ ...errors, phone: '' });
                   }}
                   className={`w-full p-3 rounded-xl border text-xs sm:text-sm ${
-                    errors.phone ? 'border-rose-400' : 'border-slate-200 focus:border-[#159A91]'
+                    errors.phone ? 'border-rose-400' : 'border-slate-200 focus:border-[#B3542F]'
                   } focus:outline-none`}
                 />
                 {errors.phone && (
@@ -277,7 +277,7 @@ export const Contact: React.FC = () => {
                   placeholder="name@example.com"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm focus:border-[#159A91] focus:outline-none"
+                  className="w-full p-3 rounded-xl border border-slate-200 text-xs sm:text-sm focus:border-[#B3542F] focus:outline-none"
                 />
               </div>
 
@@ -289,7 +289,7 @@ export const Contact: React.FC = () => {
                 <select
                   value={formData.branchId}
                   onChange={(e) => setFormData({ ...formData, branchId: e.target.value })}
-                  className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-800 text-xs sm:text-sm focus:border-[#159A91] focus:outline-none"
+                  className="w-full p-3 rounded-xl border border-slate-200 bg-white text-slate-800 text-xs sm:text-sm focus:border-[#B3542F] focus:outline-none"
                 >
                   <option value="">{language === 'ar' ? 'أي فرع / استفسار عام' : 'Any Branch / General'}</option>
                   {BRANCHES.map((b) => (
@@ -313,7 +313,7 @@ export const Contact: React.FC = () => {
                   if (errors.message) setErrors({ ...errors, message: '' });
                 }}
                 className={`w-full p-3 rounded-xl border text-xs sm:text-sm ${
-                  errors.message ? 'border-rose-400' : 'border-slate-200 focus:border-[#159A91]'
+                  errors.message ? 'border-rose-400' : 'border-slate-200 focus:border-[#B3542F]'
                 } focus:outline-none`}
               />
               {errors.message && (

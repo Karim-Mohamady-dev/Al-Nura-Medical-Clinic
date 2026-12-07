@@ -180,7 +180,7 @@ function MainAppContent() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAFCFB] text-[#243746] font-sans">
+    <div className="min-h-screen flex flex-col bg-[#FCF8F3] text-[#34272E] font-sans">
       
       {/* Top Banner & Announcement */}
       <DemoNoticeBanner />
